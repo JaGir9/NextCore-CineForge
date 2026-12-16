@@ -1,0 +1,79 @@
+{
+  "audio_stems": [
+    {
+      "ducking": false,
+      "file": "audio/dialogue.wav",
+      "gain_db": 0,
+      "start_seconds": 0,
+      "stem": "dialogue"
+    },
+    {
+      "ducking": true,
+      "file": "audio/ambience.wav",
+      "gain_db": -18,
+      "start_seconds": 0,
+      "stem": "ambience"
+    },
+    {
+      "ducking": true,
+      "file": "audio/music.wav",
+      "gain_db": -16,
+      "start_seconds": 0,
+      "stem": "music"
+    },
+    {
+      "ducking": false,
+      "file": "audio/sfx.wav",
+      "gain_db": -6,
+      "start_seconds": 0,
+      "stem": "sfx"
+    }
+  ],
+  "clips": [
+    {
+      "boundary_qc": "pending",
+      "order": 1,
+      "scene_id": "SC-001",
+      "shot_id": "SH-001",
+      "source_file": "media/mezzanine/SH-001-T01.mp4",
+      "source_in_seconds": 0.5,
+      "source_out_seconds": 5.5,
+      "take_id": "SH-001-T01",
+      "timeline_start_seconds": 0,
+      "transition_in": {
+        "duration_seconds": 0,
+        "type": "hard_cut"
+      },
+      "transition_out": {
+        "duration_seconds": 0,
+        "type": "match_cut"
+      }
+    }
+  ],
+  "export": {
+    "audio_codec": "aac",
+    "loudness_target_lufs": -16,
+    "master_file": "delivery/master.mp4",
+    "true_peak_dbtp": -1.5,
+    "video_codec": "h264"
+  },
+  "project_id": "PRJ-001",
+  "schema_version": "1.0.0",
+  "subtitles": [
+    {
+      "burned_in": false,
+      "file": "subtitles/subtitle-id.srt",
+      "language": "id"
+    }
+  ],
+  "timeline": {
+    "aspect_ratio": "16:9",
+    "audio_channels": 2,
+    "audio_sample_rate": 48000,
+    "color_space": "bt709",
+    "fps": 24,
+    "height": 1080,
+    "width": 1920
+  },
+  "title": "Judul Proyek"
+}

@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Validate NextCore CineForge structure, links, JSON, and script syntax."""
+
+from __future__ import annotations
+
+import json
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+REQUIRED_FILES = [
+    "README.md",
+    "SKILL.md",
+    "skill.yaml",
+    "LICENSE",
+    "NOTICE.md",
+    "SECURITY.md",
+    "CHANGELOG.md",
+    ".gitignore",
+    "references/intake-and-modes.md",
+    "references/production-pipeline.md",
+    "references/story-dramaturgy.md",
+    "references/character-consistency.md",
+    "references/art-continuity-bible.md",
+    "references/storyboard-keyframes.md",
+    "references/prompt-compiler.md",
+    "references/backends-and-cost.md",
+    "references/generation-and-takes.md",
+    "references/stitching-editing.md",
+    "references/qc-five-gates.md",
+    "references/audio-dialogue-subtitles.md",
+    "references/failure-repair.md",
+    "references/combat-cultivation.md",
+    "references/code-rendered-modes.md",
+    "references/delivery-platforms.md",
+    "references/sources-and-licenses.md",
+    "templates/project-brief.md",
+    "templates/character-bible.md",
+    "templates/continuity-ledger.md",
+    "templates/storyboard.md",
+    "templates/shot-card.md",
+    "templates/prompt-pack.md",
+    "templates/edit-decision-list.json",
+    "templates/qc-report.md",
+    "templates/take-log.md",
+    "templates/delivery-checklist.md",
+    "examples/README.md",
+    "examples/pilot-project.json",
+    "examples/sample-storyboard.md",
+    "examples/sample-qc-report.md",
+    "schemas/project.schema.json",
+    "scripts/init_project.py",
+    "scripts/validate_project.py",
+    "scripts/probe_media.py",
+    "scripts/extract_qc_frames.py",
+    "scripts/qc_media.py",
+    "scripts/normalize_clip.py",
+    "scripts/assemble_timeline.py",
+    "scripts/score_qc.py",
+    "tests/test_scripts.py",
+]
+
+REQUIRED_PHRASES = {
+    "SKILL.md": [
+        "Bahasa Indonesia",
+        "keyframe bersama",
+        "match-cut",
+        "QC lima gerbang",
+        "Blocker mengalahkan skor",
+        "handle editing",
+        "scene tersulit",
+        "Muse Video",
+        "Seedance",
+        "Kling",
+        "Veo",
+    ],
+    "references/qc-five-gates.md": [
+        "Gerbang 1",
+        "Gerbang 2",
+        "Gerbang 3",
+        "Gerbang 4",
+        "Gerbang 5",
+        "blocker",
+    ],
+    "references/stitching-editing.md": [
+        "mezzanine",
+        "hard cut",
+        "crossfade",
+        "frame duplikat",
+    ],
+    "references/character-consistency.md": [
+        "anchor",
+        "character sheet",
+        "varian pakaian",
+    ],
+    "references/sources-and-licenses.md": [
+        "MIT",
+        "Apache-2.0",
+        "CC BY 4.0",
+        "atribusi",
+    ],
+}
+
+SECRET_PATTERNS = [
+    re.compile(r"sk-[A-Za-z0-9_-]{20,}"),
+    re.compile(r"ghp_[A-Za-z0-9]{20,}"),
+    re.compile(r"github_pat_[A-Za-z0-9_]{20,}"),
+    re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
+]
+
+
+def fail(message: str) -> None:
+    print(f"FAIL: {message}")
+    raise SystemExit(1)
+
+
+def main() -> int:
+    for relative in REQUIRED_FILES:
+        path = ROOT / relative
+        if not path.is_file():
+            fail(f"missing required file: {relative}")
+        if path.stat().st_size == 0:
+            fail(f"empty required file: {relative}")
+
+    skill_yaml = (ROOT / "skill.yaml").read_text(encoding="utf-8")
+    if not re.search(r"^name:\s*nextcore_cineforge\s*$", skill_yaml, re.M):
+        fail("skill.yaml name does not match folder")
+    if "include_in_prompt: true" not in skill_yaml:
+        fail("skill.yaml must include the skill in prompt")
+
+    for relative, phrases in REQUIRED_PHRASES.items():
+        text = (ROOT / relative).read_text(encoding="utf-8").lower()
+        for phrase in phrases:
+            if phrase.lower() not in text:
+                fail(f"{relative} missing phrase: {phrase}")
+
+    skill_text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    links = re.findall(
+        r"\]\((references/[^)]+|templates/[^)]+|examples/[^)]+|schemas/[^)]+)\)",
+        skill_text,
+    )
+    if len(links) < 25:
+        fail("SKILL.md does not link enough references, templates, and examples")
+    for link in links:
+        if not (ROOT / link).is_file():
+            fail(f"broken SKILL.md link: {link}")
+
+    for relative in [
+        "templates/edit-decision-list.json",
+        "examples/pilot-project.json",
+        "schemas/project.schema.json",
+    ]:
+        try:
+            json.loads((ROOT / relative).read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            fail(f"invalid JSON in {relative}: {exc}")
+
+    for path in sorted((ROOT / "scripts").glob("*.py")):
+        result = subprocess.run(
+            [sys.executable, "-m", "py_compile", str(path)],
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        if result.returncode != 0:
+            fail(f"script does not compile: {path.name}\n{result.stderr}")
+
+    for path in ROOT.rglob("*"):
+        if not path.is_file() or "__pycache__" in path.parts:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            fail(f"non-UTF-8 file in skill package: {path.relative_to(ROOT)}")
+        for pattern in SECRET_PATTERNS:
+            if pattern.search(text):
+                fail(f"possible secret in {path.relative_to(ROOT)}")
+
+    print(f"PASS: {len(REQUIRED_FILES)} required files present")
+    print(f"PASS: {len(links)} SKILL.md links resolve")
+    print("PASS: required production and QC phrases present")
+    print("PASS: JSON templates, example, and schema parse")
+    print("PASS: scripts compile")
+    print("PASS: no likely embedded secrets found")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

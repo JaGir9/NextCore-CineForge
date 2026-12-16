@@ -1,0 +1,7 @@
+name: nextcore_cineforge
+title: NextCore CineForge
+description: Produce animated films, motion comics, vertical short dramas, and code-rendered videos with Indonesian-first direction, character and continuity locks, storyboard and shared keyframes, multi-backend prompt compilation for Muse Video, Seedance, Kling, Veo, or generic generators, take management, scene stitching, five-gate quality control, audio and subtitle finishing, failure repair, and platform delivery.
+category: Creative production
+include_in_prompt: true
+skill_improvement:
+  managed: true

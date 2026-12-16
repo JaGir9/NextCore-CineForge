@@ -1,1 +1,153 @@
-# NextCore-CineForge
+# NextCore CineForge
+
+**AI Film Production, Continuity & QC Engine**
+
+NextCore CineForge adalah skill produksi film AI berbahasa Indonesia untuk
+film animasi, komik bergerak, drama vertikal, video stickman/faceless, dan
+video promosi render kode. Skill ini menggabungkan penyutradaraan, penguncian
+karakter, storyboard, keyframe bersama, prompt multi-backend, manajemen take,
+penggabungan scene, QC lima gerbang, penyelesaian audio/subtitle, dan
+penyerahan platform dalam satu alur modular.
+
+Fokus utamanya bukan sekadar menghasilkan klip. Fokusnya adalah membuat
+seluruh scene terasa berasal dari film yang sama: wajah, rambut, pakaian,
+properti, lokasi, cahaya, arah gerak, suara, dan ritme tetap sinkron dari
+frame pertama sampai frame terakhir.
+
+## Prinsip utama
+
+1. **Bahasa Indonesia sebagai default.** Dialog, arahan, laporan, dan
+   persetujuan memakai Bahasa Indonesia kecuali proyek menentukan lain.
+2. **Karakter dikunci sebelum storyboard.** Anchor wajah/tubuh, character
+   sheet, ciri khas, dan varian pakaian disetujui sebelum produksi.
+3. **Kontinuitas dirancang, bukan ditambal.** Setiap scene memiliki keadaan
+   masuk, perubahan, dan keadaan keluar.
+4. **Keyframe bersama untuk match-cut.** Frame akhir scene N menjadi frame
+   awal scene N+1 bila kedua scene berlanjut langsung.
+5. **Segment pendek, cut jelas.** Segment generate umumnya 5–15 detik dengan
+   cut 2–5 detik, disesuaikan kemampuan backend.
+6. **Handle editing.** Klip direncanakan memiliki cadangan 0,5–1 detik di
+   awal dan akhir bila backend mendukung.
+7. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
+   sambungan/urutan scene, dan hasil akhir.
+8. **Blocker mengalahkan skor.** Wajah berganti, jari tambahan yang jelas,
+   properti penting hilang, dialog salah, atau sambungan rusak wajib
+   diperbaiki berapa pun skor totalnya.
+9. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
+   sebelum batch berbayar.
+10. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
+    dikompilasi untuk Muse Video, Seedance, Kling, Veo, generator generik,
+    animatic, atau render kode.
+
+## Alur produksi
+
+```text
+Brief
+  -> konsep dan naskah
+  -> character bible + art/continuity bible
+  -> storyboard + keyframe bersama
+  -> pilot scene tersulit
+  -> prompt pack per backend
+  -> generate segment dan manajemen take
+  -> QC tiap klip
+  -> normalisasi mezzanine
+  -> stitching scene + audio stems + subtitle
+  -> QC sambungan dan film penuh
+  -> master platform
+```
+
+Persetujuan pengguna diminta pada titik yang menentukan hasil atau biaya:
+konsep, karakter, storyboard/keyframe, batch generate berbayar, dan master
+akhir. Langkah kecil yang tidak mengubah arah tidak perlu berhenti berulang
+kali.
+
+## Mode produksi
+
+- **Film animasi / manhwa:** karakter bergaya, keyframe, match-cut, dialog,
+  voice-over, dan editing sinematik.
+- **Komik bergerak / drama vertikal:** panel atau shot vertikal, ritme cepat,
+  subtitle besar, hook awal, dan episode pendek.
+- **Aksi dan kultivasi:** blocking pertarungan, koordinat ruang, jurus,
+  dampak, senjata, dan kontinuitas cedera/pakaian.
+- **Stickman / faceless:** aset berlapis dan render kode untuk konsistensi
+  tinggi tanpa kredit model video.
+- **Promo produk / aplikasi:** motion graphics, screenshot, teks tajam,
+  beat sync, dan ekspor yang dapat diedit.
+- **Animatic / previsualisasi:** storyboard bergerak, suara sementara, dan
+  timing final sebelum generate video mahal.
+
+## Struktur skill
+
+```text
+NextCore-CineForge/
+|-- SKILL.md
+|-- skill.yaml
+|-- README.md
+|-- NOTICE.md
+|-- SECURITY.md
+|-- CHANGELOG.md
+|-- references/     # modul produksi, kontinuitas, backend, stitching, QC
+|-- templates/      # brief, bible, ledger, storyboard, EDL, laporan QC
+|-- examples/       # proyek pilot dan contoh laporan
+|-- schemas/        # skema project.json
+|-- scripts/        # validator, probe, QC, normalisasi, assembly, scoring
+`-- tests/          # tes struktur dan script dengan media sintetis
+```
+
+## Script lokal
+
+Semua script memakai Python standard library dan `ffmpeg`/`ffprobe` lokal.
+Script tidak mengakses jaringan atau kredensial.
+
+```bash
+python3 scripts/init_project.py ./proyek-film --title "Judul Film"
+python3 scripts/validate_project.py ./proyek-film/project.json
+python3 scripts/probe_media.py ./klip/scene-01.mp4
+python3 scripts/extract_qc_frames.py ./klip/scene-01.mp4 --output-dir ./qc/scene-01
+python3 scripts/qc_media.py ./klip/scene-01.mp4 --json-output ./qc/scene-01.json --markdown-output ./qc/scene-01.md
+python3 scripts/normalize_clip.py ./klip/scene-01.mp4 ./mezzanine/scene-01.mp4 --width 1920 --height 1080 --fps 24
+python3 scripts/assemble_timeline.py ./edit/timeline.json ./master/film.mp4
+python3 scripts/score_qc.py ./qc/scene-01-score.json
+```
+
+Gunakan `--help` pada setiap script untuk opsi lengkap.
+
+## QC lima gerbang
+
+| Gerbang | Waktu | Keputusan utama |
+|---|---|---|
+| A. Pra-generate | Naskah, aset, storyboard | Apakah shot layak memakai kredit? |
+| B. Keyframe | Sebelum video | Apakah karakter dan sambungan sudah benar? |
+| C. Klip | Setelah tiap generate | Apakah take diterima, diperbaiki, atau diulang? |
+| D. Sambungan | Setelah assembly awal | Apakah scene terasa menyambung? |
+| E. Final | Master selesai | Apakah file siap diterbitkan? |
+
+Skor scene memakai bobot identitas/pakaian, aksi/keadaan akhir,
+gerakan/anatomi, kontinuitas sambungan, cahaya/warna/latar, dan
+audio/dialog. Skor 85–100 lulus, 70–84 diperbaiki bila ada jalan edit, dan
+di bawah 70 digenerate ulang. Blocker selalu mengalahkan skor.
+
+## Batas yang dinyatakan jujur
+
+Skill ini meningkatkan peluang konsistensi dan menemukan kegagalan lebih
+awal, tetapi tidak dapat menjamin wajah identik 100% pada model generatif.
+Skill juga tidak membuka pembatasan wilayah, kuota, atau kebijakan backend.
+Bila generate video tidak tersedia, proyek tetap dapat dilanjutkan sebagai
+animatic, komik bergerak, render kode, atau prompt pack untuk backend lain.
+
+## Tes
+
+```bash
+python3 tests/test_skill_structure.py
+python3 -m unittest discover -s tests -v
+```
+
+Tes script membuat media sintetis lokal untuk memeriksa probe, ekstraksi
+frame, QC teknis, normalisasi, hard cut, dan crossfade.
+
+## Lisensi dan atribusi
+
+Kode dan dokumentasi orisinal NextCore CineForge dirilis dengan lisensi MIT.
+Riset desain dan atribusi proyek yang menginspirasi sintesis ini dicatat di
+[NOTICE.md](NOTICE.md) dan
+[references/sources-and-licenses.md](references/sources-and-licenses.md).

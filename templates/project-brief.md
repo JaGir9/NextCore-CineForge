@@ -1,0 +1,81 @@
+# Project Brief — {{judul}}
+
+## Identitas proyek
+
+- ID proyek:
+- Judul kerja:
+- Pemilik/pengambil keputusan:
+- Bahasa utama: Bahasa Indonesia
+- Genre:
+- Format: film pendek / drama vertikal / komik bergerak / stickman / promo
+- Target penonton:
+- Platform utama:
+- Tanggal mulai:
+- Target selesai:
+
+## Cerita
+
+- Logline:
+- Tema:
+- Konflik utama:
+- Ending yang diinginkan:
+- Nada visual:
+- Referensi suasana yang sah digunakan:
+- Hal yang harus dihindari:
+
+## Format teknis
+
+- Rasio aspek:
+- Resolusi master:
+- Frame rate:
+- Durasi target:
+- Color space:
+- Audio: 48 kHz / channel:
+- Subtitle: terpisah / burned-in / keduanya
+- Backend gambar:
+- Backend video:
+- Backend suara/musik:
+- Batas biaya generate:
+- Maksimal percobaan per shot: 3
+
+## Karakter utama
+
+| ID | Nama | Peran | Ciri pengunci | Varian pakaian |
+|---|---|---|---|---|
+| CHR-001 |  |  |  |  |
+
+## Lokasi dan properti kunci
+
+| ID | Nama | Fungsi cerita | Keadaan yang harus konsisten |
+|---|---|---|---|
+| LOC-001 |  |  |  |
+| PRP-001 |  |  |  |
+
+## Struktur
+
+| Scene | Tujuan | Lokasi | Durasi target | Perubahan keadaan |
+|---|---|---|---:|---|
+| SC-001 |  |  |  |  |
+
+## Gerbang persetujuan
+
+- [ ] Konsep dan ending disetujui
+- [ ] Character bible disetujui
+- [ ] Storyboard/keyframe disetujui
+- [ ] Pilot scene tersulit lulus QC
+- [ ] Batch generate dan biaya disetujui
+- [ ] Picture lock disetujui
+- [ ] Master final disetujui
+
+## Risiko utama
+
+| Risiko | Dampak | Mitigasi |
+|---|---|---|
+| Konsistensi wajah |  | Anchor, keyframe bersama, segment pendek |
+| Biaya generate |  | Pilot, preview batch, batas percobaan |
+| Audio/dialog |  | Stem terpisah, subtitle setelah picture lock |
+| Lisensi aset |  | Daftar sumber dan izin |
+
+## Definisi selesai
+
+Proyek selesai bila master final lulus QC lima gerbang, tidak memiliki blocker terbuka, subtitle dan audio sinkron, paket delivery lengkap, dan arsip proyek dapat dibuka kembali.

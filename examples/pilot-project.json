@@ -1,0 +1,348 @@
+{
+  "assets": {
+    "characters": [
+      {
+        "anchor_files": [
+          "assets/characters/CHR-001-anchor-front.png",
+          "assets/characters/CHR-001-headshot.png",
+          "assets/characters/CHR-001-profile.png"
+        ],
+        "continuity_locks": [
+          "rambut hitam sebahu dengan belahan kiri",
+          "mata cokelat gelap",
+          "tahi lalat kecil di pipi kanan",
+          "jaket biru navy dengan trim emas"
+        ],
+        "id": "CHR-001",
+        "name": "Nara",
+        "state_variants": [
+          "kering",
+          "basah oleh hujan",
+          "kelelahan"
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "anchor_files": [
+          "assets/locations/LOC-001-plate.png"
+        ],
+        "continuity_locks": [
+          "jembatan batu melengkung",
+          "dua tiang lentera di sisi kanan",
+          "sungai gelap di bawah"
+        ],
+        "id": "LOC-001",
+        "name": "Jembatan Batu",
+        "state_variants": [
+          "hujan ringan",
+          "hujan reda"
+        ]
+      },
+      {
+        "anchor_files": [
+          "assets/locations/LOC-002-plate.png"
+        ],
+        "continuity_locks": [
+          "pintu kayu melengkung",
+          "tangga batu basah",
+          "lentera besar di tengah ruangan"
+        ],
+        "id": "LOC-002",
+        "name": "Menara Lentera",
+        "state_variants": [
+          "gelap",
+          "menyala hangat"
+        ]
+      }
+    ],
+    "props": [
+      {
+        "anchor_files": [
+          "assets/props/PRP-001-sheet.png"
+        ],
+        "continuity_locks": [
+          "rangka kuningan",
+          "kaca amber",
+          "gagang melengkung"
+        ],
+        "id": "PRP-001",
+        "name": "Lentera Kuningan",
+        "state_variants": [
+          "padam",
+          "menyala"
+        ]
+      }
+    ]
+  },
+  "delivery": {
+    "loudness_target_lufs": -16,
+    "master_file": "delivery/Lentera-Terakhir_16x9_1920x1080_24fps_v1.mp4",
+    "platforms": [
+      "youtube",
+      "shorts"
+    ],
+    "subtitles": [
+      {
+        "burned_in": false,
+        "file": "subtitles/Lentera-Terakhir_id.srt",
+        "language": "id"
+      }
+    ],
+    "true_peak_dbtp": -1.5
+  },
+  "format": {
+    "aspect_ratio": "16:9",
+    "audio": {
+      "channels": 2,
+      "sample_rate": 48000
+    },
+    "color_space": "bt709",
+    "duration_target_seconds": 20,
+    "fps": 24,
+    "height": 1080,
+    "width": 1920
+  },
+  "project": {
+    "genre": "fantasi animasi",
+    "id": "PRJ-001",
+    "language": "id",
+    "logline": "Seorang penjaga lentera muda menyeberangi jembatan hujan untuk menyalakan kembali cahaya desa sebelum fajar.",
+    "status": "pilot",
+    "title": "Lentera Terakhir"
+  },
+  "qc": {
+    "gates": {
+      "clip": {
+        "blockers": [],
+        "score": 89,
+        "status": "pass"
+      },
+      "final": {
+        "blockers": [],
+        "score": null,
+        "status": "pending"
+      },
+      "keyframe": {
+        "blockers": [],
+        "score": 92,
+        "status": "pass"
+      },
+      "pre_generation": {
+        "blockers": [],
+        "score": 94,
+        "status": "pass"
+      },
+      "sequence": {
+        "blockers": [],
+        "score": 90,
+        "status": "pass"
+      }
+    },
+    "scene_scores": [
+      {
+        "action_exit": 18,
+        "audio_dialogue": 8,
+        "identity_wardrobe": 23,
+        "light_background": 9,
+        "motion_anatomy": 13,
+        "scene_id": "SC-001",
+        "splice_continuity": 19,
+        "status": "pass",
+        "total": 90
+      },
+      {
+        "action_exit": 18,
+        "audio_dialogue": 9,
+        "identity_wardrobe": 22,
+        "light_background": 9,
+        "motion_anatomy": 12,
+        "scene_id": "SC-002",
+        "splice_continuity": 18,
+        "status": "pass",
+        "total": 88
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "audio": {
+        "ambience": "hujan ringan dan sungai",
+        "dialogue": "",
+        "music": "piano lembut mulai masuk",
+        "sfx": "langkah di batu basah"
+      },
+      "change": "Nara berjalan menyeberangi jembatan saat hujan mulai reda.",
+      "entry_state": "Nara berdiri di ujung kiri jembatan, memegang lentera padam di tangan kanan.",
+      "exit_state": "Nara tiba di ujung kanan jembatan dan menatap pintu menara.",
+      "id": "SC-001",
+      "location_id": "LOC-001",
+      "shot_ids": [
+        "SH-001",
+        "SH-002"
+      ],
+      "title": "Menyeberangi Jembatan",
+      "transition_to_next": "match_cut"
+    },
+    {
+      "audio": {
+        "ambience": "hujan jauh dan ruangan batu",
+        "dialogue": "Akhirnya menyala.",
+        "music": "piano menghangat",
+        "sfx": "pintu kayu dan api kecil"
+      },
+      "change": "Nara masuk, mengangkat lentera, dan menyalakannya.",
+      "entry_state": "Nara berada di depan pintu menara dengan lentera padam di tangan kanan.",
+      "exit_state": "Ruangan diterangi cahaya amber dan Nara tersenyum lega.",
+      "id": "SC-002",
+      "location_id": "LOC-002",
+      "shot_ids": [
+        "SH-003",
+        "SH-004"
+      ],
+      "title": "Menyalakan Lentera",
+      "transition_to_next": "none"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "shots": [
+    {
+      "action": "Nara mulai berjalan dari kiri ke kanan menyeberangi jembatan.",
+      "asset_ids": [
+        "CHR-001",
+        "LOC-001",
+        "PRP-001"
+      ],
+      "camera": "statis",
+      "dialogue": "",
+      "duration_seconds": 5,
+      "entry_state": "Nara di ujung kiri jembatan, lentera padam di tangan kanan.",
+      "exit_state": "Nara berada di tengah jembatan dan tetap berjalan ke kanan.",
+      "id": "SH-001",
+      "keyframes": {
+        "first": "keyframes/KF-001.png",
+        "last": "keyframes/KF-002.png"
+      },
+      "qc_status": "pass",
+      "scene_id": "SC-001",
+      "shot_size": "wide"
+    },
+    {
+      "action": "Nara menyelesaikan penyeberangan dan berhenti menatap pintu menara.",
+      "asset_ids": [
+        "CHR-001",
+        "LOC-001",
+        "PRP-001"
+      ],
+      "camera": "tracking perlahan ke kanan",
+      "dialogue": "",
+      "duration_seconds": 5,
+      "entry_state": "Nara berada di tengah jembatan dan berjalan ke kanan.",
+      "exit_state": "Nara berhenti di ujung kanan jembatan, lentera tetap di tangan kanan.",
+      "id": "SH-002",
+      "keyframes": {
+        "first": "keyframes/KF-002.png",
+        "last": "keyframes/KF-003.png"
+      },
+      "qc_status": "pass",
+      "scene_id": "SC-001",
+      "shot_size": "medium"
+    },
+    {
+      "action": "Nara membuka pintu dan masuk ke menara.",
+      "asset_ids": [
+        "CHR-001",
+        "LOC-002",
+        "PRP-001"
+      ],
+      "camera": "statis",
+      "dialogue": "",
+      "duration_seconds": 5,
+      "entry_state": "Nara di depan pintu menara, lentera padam di tangan kanan.",
+      "exit_state": "Nara berada di dalam menara dan menghadap lentera besar.",
+      "id": "SH-003",
+      "keyframes": {
+        "first": "keyframes/KF-003.png",
+        "last": "keyframes/KF-004.png"
+      },
+      "qc_status": "warn",
+      "scene_id": "SC-002",
+      "shot_size": "medium"
+    },
+    {
+      "action": "Nara menyalakan lentera dan tersenyum lega.",
+      "asset_ids": [
+        "CHR-001",
+        "LOC-002",
+        "PRP-001"
+      ],
+      "camera": "dolly-in sangat perlahan",
+      "dialogue": "Akhirnya menyala.",
+      "duration_seconds": 5,
+      "entry_state": "Nara menghadap lentera besar dengan lentera kecil padam di tangan kanan.",
+      "exit_state": "Lentera menyala amber dan wajah Nara terlihat lega.",
+      "id": "SH-004",
+      "keyframes": {
+        "first": "keyframes/KF-004.png",
+        "last": "keyframes/KF-005.png"
+      },
+      "qc_status": "pass",
+      "scene_id": "SC-002",
+      "shot_size": "close_up"
+    }
+  ],
+  "takes": [
+    {
+      "backend": "pilot-backend",
+      "blockers": [],
+      "file": "media/takes/SH-001-T01.mp4",
+      "id": "SH-001-T01",
+      "score": 91,
+      "shot_id": "SH-001",
+      "status": "selected",
+      "version": 1
+    },
+    {
+      "backend": "pilot-backend",
+      "blockers": [],
+      "file": "media/takes/SH-002-T01.mp4",
+      "id": "SH-002-T01",
+      "score": 89,
+      "shot_id": "SH-002",
+      "status": "selected",
+      "version": 1
+    },
+    {
+      "backend": "pilot-backend",
+      "blockers": [
+        "CF-ANA-01"
+      ],
+      "file": "media/takes/SH-003-T01.mp4",
+      "id": "SH-003-T01",
+      "score": 62,
+      "shot_id": "SH-003",
+      "status": "rejected",
+      "version": 1
+    },
+    {
+      "backend": "pilot-backend",
+      "blockers": [],
+      "file": "media/takes/SH-003-T02.mp4",
+      "id": "SH-003-T02",
+      "score": 86,
+      "shot_id": "SH-003",
+      "status": "selected",
+      "version": 2
+    },
+    {
+      "backend": "pilot-backend",
+      "blockers": [],
+      "file": "media/takes/SH-004-T01.mp4",
+      "id": "SH-004-T01",
+      "score": 92,
+      "shot_id": "SH-004",
+      "status": "selected",
+      "version": 1
+    }
+  ]
+}

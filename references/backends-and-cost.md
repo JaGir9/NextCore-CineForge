@@ -41,6 +41,13 @@ Untuk setiap backend, catat:
 
 Cocok bila akses tersedia dan alur Muse-native diinginkan. Periksa pembatasan wilayah, batas segment, snapshot continuation, referensi, dan kekuatan face-lock. Bila terblokir, skill tetap dapat menyiapkan praproduksi dan prompt pack.
 
+Profil awal Muse Video 2 untuk perencana durasi adalah segment 4–30 detik,
+durasi bawaan sekitar 10 detik, dan maksimal 6 klip per pesan/permintaan
+dalam alur Muse. Capability dan kuota aktif tetap wajib diverifikasi ulang.
+Mode Kualitas Maksimal tidak memakai 30 detik sebagai default: rata-rata
+proyek 10–12 detik, segment biasa maksimal 15 detik, dan durasi di atas
+20 detik hanya pengecualian establishing sangat sederhana.
+
 ### Seedance
 
 Cocok untuk referensi multimodal dan segment multi-shot bila fitur aktif mendukung. Periksa batas referensi, durasi, aturan wajah, bahasa dialog, dan biaya per segment.
@@ -90,7 +97,11 @@ Harga yang belum terverifikasi harus ditandai sebagai perkiraan, bukan fakta.
 
 Bila satu gerbang gagal, pilihannya adalah menyederhanakan shot, mengganti backend, memakai animatic/render kode, menunda generate, atau meminta persetujuan biaya tambahan.
 
-## Mode hemat
+## Mode kualitas dan hemat
+
+Mode Kualitas Maksimal Terarah adalah default rekomendasi. Mode hemat hanya
+dipilih bila kuota/biaya lebih penting daripada konsistensi maksimum, dengan
+trade-off dinyatakan kepada pemilik proyek.
 
 - Buat keyframe dan animatic sebelum video.
 - Uji satu segment tersulit.

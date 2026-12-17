@@ -5,6 +5,9 @@
 - ID proyek:
 - Rasio aspek:
 - Durasi target:
+- Mode kualitas/durasi: Mode Kualitas Maksimal Terarah
+- Rata-rata segment: 10–12 detik
+- File rencana durasi:
 - Versi storyboard:
 - Status: draft / disetujui / picture lock
 
@@ -54,3 +57,4 @@
 - [ ] Dialog muat dalam durasi
 - [ ] Scene tersulit dipilih untuk pilot
 - [ ] Total durasi sesuai target
+- [ ] Rencana durasi, batch, babak, dan cadangan generate ulang lulus pemeriksaan

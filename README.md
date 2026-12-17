@@ -2,7 +2,7 @@
 
 **AI Film Production, Continuity, ContentGuard & QC Engine**
 
-Versi **1.3.0**
+Versi **1.4.0**
 
 NextCore CineForge adalah skill produksi film AI berbahasa Indonesia untuk
 film animasi, komik bergerak, drama vertikal, video stickman/faceless, dan
@@ -27,8 +27,11 @@ frame pertama sampai frame terakhir.
    masuk, perubahan, dan keadaan keluar.
 4. **Keyframe bersama untuk match-cut.** Frame akhir scene N menjadi frame
    awal scene N+1 bila kedua scene berlanjut langsung.
-5. **Segment pendek, cut jelas.** Segment generate umumnya 5–15 detik dengan
-   cut 2–5 detik, disesuaikan kemampuan backend.
+5. **Mode Kualitas Maksimal Terarah.** Durasi segment menyesuaikan jenis
+   adegan, kompleksitas, dan dialog secara terarah, bukan random. Target
+   rata-rata proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5
+   detik, batch dan babak 1–3 menit dihitung presisi, serta cadangan
+   generate ulang 25%.
 6. **Handle editing.** Klip direncanakan memiliki cadangan 0,5–1 detik di
    awal dan akhir bila backend mendukung.
 7. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
@@ -70,7 +73,7 @@ Brief + intake ContentGuard
   -> konsep, nilai tambah, sidik jari anti-templat, audit sumber/hak
   -> naskah
   -> character bible + art/continuity bible
-  -> storyboard + keyframe bersama
+  -> storyboard + rencana durasi presisi + keyframe bersama
   -> pilot scene tersulit
   -> prompt pack per backend
   -> generate segment dan manajemen take
@@ -139,6 +142,8 @@ python3 scripts/normalize_clip.py ./klip/scene-01.mp4 ./mezzanine/scene-01.mp4 -
 python3 scripts/assemble_timeline.py ./edit/timeline.json ./master/film.mp4
 python3 scripts/score_qc.py ./qc/scene-01-score.json
 python3 scripts/audit_content_similarity.py ./contentguard/fingerprints.json --markdown-output ./contentguard/similarity.md
+python3 scripts/plan_duration.py ./rencana-durasi.json --markdown-output ./rencana-durasi-hasil.md
+python3 scripts/plan_duration.py --target-minutes 30 --mode quality
 ```
 
 Gunakan `--help` pada setiap script untuk opsi lengkap.

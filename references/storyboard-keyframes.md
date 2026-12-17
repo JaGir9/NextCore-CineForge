@@ -6,7 +6,7 @@ Modul ini menerjemahkan naskah menjadi shot yang dapat digenerate dan disambung.
 
 ## Aturan
 
-1. Segment generate umumnya 5–15 detik. Cut di dalam segment umumnya 2–5 detik.
+1. Gunakan Mode Kualitas Maksimal Terarah: durasi segment menyesuaikan jenis adegan, kompleksitas, dan dialog; target rata-rata proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5 detik.
 2. Satu cut hanya mempunyai satu aksi utama dan satu gerakan kamera utama.
 3. Setiap cut mempunyai fungsi cerita, komposisi, blocking, eyeline, fokus, cahaya, suara, dan keadaan akhir.
 4. Scene yang berlanjut langsung memakai keyframe bersama: frame akhir scene N adalah frame awal scene N+1.
@@ -49,7 +49,7 @@ Setiap shot dicatat dengan bidang berikut:
 
 1. Baca kartu scene dan continuity ledger.
 2. Tentukan beat visual yang wajib terlihat penonton.
-3. Bagi scene menjadi segment 5–15 detik berdasarkan backend dan kompleksitas.
+3. Bagi scene menjadi segment berdasarkan matriks Mode Kualitas Maksimal, backend, kompleksitas, dan dialog; jalankan `scripts/plan_duration.py` untuk alokasi total, batch, babak, dan cadangan.
 4. Bagi segment menjadi cut 2–5 detik.
 5. Tentukan blocking dan arah layar sebelum memilih kamera.
 6. Tentukan ukuran shot berdasarkan informasi dan emosi.
@@ -104,7 +104,8 @@ Animatic dibuat dari keyframe, dialog sementara, ambience, dan musik sementara. 
 
 ## Checklist storyboard/keyframe
 
-- [ ] Segment 5–15 detik dan cut 2–5 detik.
+- [ ] Rata-rata segment 10–12 detik, segment biasa maksimal 15 detik, dan cut 2–5 detik.
+- [ ] Rencana durasi presisi, batch, babak, dan cadangan generate ulang tercatat.
 - [ ] Setiap cut mempunyai fungsi cerita.
 - [ ] Blocking, eyeline, dan arah layar jelas.
 - [ ] Keadaan akhir setiap segment eksplisit.

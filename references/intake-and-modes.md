@@ -14,8 +14,23 @@ Bahasa kerja default adalah Bahasa Indonesia. Dialog, narasi, subtitle, dan lapo
 4. Persetujuan hanya diminta pada titik penting: konsep/brief, karakter dan gaya visual, storyboard/keyframe, batch generate yang berbiaya, serta hasil akhir. Langkah kecil yang masih dapat dibatalkan tidak perlu berhenti menunggu persetujuan.
 5. Jangan menjanjikan wajah identik seratus persen. Sampaikan bahwa konsistensi diperkuat melalui anchor, keyframe, ledger, dan QC, tetapi hasil akhir tetap bergantung pada backend.
 6. Bila backend belum tersedia karena wilayah, akun, kuota, atau biaya, tawarkan jalur persiapan: naskah, aset, storyboard, keyframe, animatic, prompt siap pakai, atau mode render kode.
-7. Mode hemat adalah default untuk proyek baru. Uji scene tersulit lebih dulu sebelum memproduksi seluruh film.
+7. Mode Kualitas Maksimal Terarah adalah default kualitas; mode hemat dipilih hanya bila kuota/biaya menjadi batas utama. Uji scene tersulit lebih dulu sebelum memproduksi seluruh film.
 8. Semua keputusan yang memengaruhi kontinuitas harus masuk ke dokumen proyek, bukan hanya percakapan.
+
+## Mode kualitas dan durasi
+
+### Mode Kualitas Maksimal Terarah
+
+Default rekomendasi untuk hasil paling bagus. Durasi segment menyesuaikan
+jenis adegan, kompleksitas, dan dialog secara terarah, bukan random. Target
+rata-rata proyek 10–12 detik per segment; segment biasa maksimal 15 detik;
+20–30 detik hanya pengecualian establishing sangat sederhana. Perencana
+durasi menghitung total, batch, babak 1–3 menit, dan cadangan generate ulang
+25%. Detailnya ada di
+[Mode Kualitas Maksimal Terarah](max-quality-duration-planning.md).
+
+Mode seimbang dan hemat kuota hanya dipilih bila pemilik proyek menerima
+trade-off kualitas/konsistensi demi jumlah segment yang lebih sedikit.
 
 ## Mode produksi
 
@@ -60,7 +75,7 @@ Untuk pengguna yang akan generate sendiri di layanan eksternal. Keluarannya beru
 
 - Bahasa: Bahasa Indonesia.
 - Rasio: mengikuti platform; bila belum jelas, tawarkan 16:9 untuk film dan 9:16 untuk drama vertikal.
-- Segment generate: 5–15 detik, disesuaikan backend.
+- Segment generate: Mode Kualitas Maksimal Terarah, rata-rata proyek 10–12 detik dan segment biasa maksimal 15 detik, disesuaikan adegan/backend.
 - Cut di dalam segment: 2–5 detik.
 - Handle editing: 0,5–1 detik di awal dan akhir bila backend mendukung.
 - Retry: maksimal tiga percobaan per shot, satu variabel diubah setiap percobaan.
@@ -76,7 +91,7 @@ Untuk pengguna yang akan generate sendiri di layanan eksternal. Keluarannya beru
 - [ ] Backend utama/cadangan dan batas wilayah diketahui.
 - [ ] Batas biaya dan jumlah retry disepakati.
 - [ ] Risiko konsistensi dinilai.
-- [ ] Mode produksi dipilih.
+- [ ] Mode produksi dan mode kualitas/durasi dipilih.
 - [ ] Scene pilot tersulit diidentifikasi.
 - [ ] Titik persetujuan disepakati.
 

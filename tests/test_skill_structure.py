@@ -37,6 +37,7 @@ REQUIRED_FILES = [
     "references/clip-source-rights-and-value.md",
     "references/scale-perspective-continuity.md",
     "references/external-landscape-scan.md",
+    "references/max-quality-duration-planning.md",
     "references/audio-dialogue-subtitles.md",
     "references/failure-repair.md",
     "references/combat-cultivation.md",
@@ -59,11 +60,14 @@ REQUIRED_FILES = [
     "templates/permission-request.md",
     "templates/music-cue-sheet.md",
     "templates/external-landscape-scan.md",
+    "templates/duration-plan.md",
     "examples/README.md",
     "examples/pilot-project.json",
+        "examples/sample-duration-plan.json",
     "examples/sample-storyboard.md",
     "examples/sample-qc-report.md",
     "examples/sample-contentguard-audit.md",
+    "examples/sample-duration-plan.json",
     "schemas/project.schema.json",
     "scripts/init_project.py",
     "scripts/validate_project.py",
@@ -74,8 +78,10 @@ REQUIRED_FILES = [
     "scripts/assemble_timeline.py",
     "scripts/score_qc.py",
     "scripts/audit_content_similarity.py",
+    "scripts/plan_duration.py",
     "tests/test_scripts.py",
     "tests/test_contentguard.py",
+    "tests/test_duration_planner.py",
 ]
 
 REQUIRED_PHRASES = {
@@ -97,6 +103,8 @@ REQUIRED_PHRASES = {
         "bidang terkunci",
         "peta musik per adegan",
         "riset lanskap platform",
+        "Mode Kualitas Maksimal Terarah",
+        "10–12 detik",
     ],
     "references/qc-five-gates.md": [
         "Gerbang 1",
@@ -127,6 +135,13 @@ REQUIRED_PHRASES = {
         "pengungkapan AI realistis",
         "made for kids",
         "blocker",
+    ],
+    "references/max-quality-duration-planning.md": [
+        "Mode Kualitas Maksimal Terarah",
+        "bukan random",
+        "10–12 detik",
+        "cadangan generate ulang",
+        "plan_duration.py",
     ],
     "references/external-landscape-scan.md": [
         "sebelum konsep dikunci",
@@ -201,11 +216,11 @@ def main() -> int:
         fail("skill.yaml name does not match folder")
     if "include_in_prompt: true" not in skill_yaml:
         fail("skill.yaml must include the skill in prompt")
-    if not re.search(r"^version:\s*1\.3\.0\s*$", skill_yaml, re.M):
-        fail("skill.yaml version must be 1.3.0")
+    if not re.search(r"^version:\s*1\.4\.0\s*$", skill_yaml, re.M):
+        fail("skill.yaml version must be 1.4.0")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    if "## 1.3.0 - 2026-12-17" not in changelog:
-        fail("CHANGELOG.md missing 1.3.0 entry")
+    if "## 1.4.0 - 2026-12-17" not in changelog:
+        fail("CHANGELOG.md missing 1.4.0 entry")
 
     for relative, phrases in REQUIRED_PHRASES.items():
         text = (ROOT / relative).read_text(encoding="utf-8").lower()
@@ -227,6 +242,7 @@ def main() -> int:
     for relative in [
         "templates/edit-decision-list.json",
         "examples/pilot-project.json",
+        "examples/sample-duration-plan.json",
         "schemas/project.schema.json",
     ]:
         try:

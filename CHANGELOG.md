@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.4.0 - 2026-12-17
+
+- Added Mode Kualitas Maksimal Terarah as the recommended quality default:
+  segment duration adapts deterministically to scene type, complexity, and
+  dialogue rather than being random or fixed at the backend maximum.
+- Added a duration matrix targeting a 10–12 second project average, normal
+  segments up to 15 seconds, and 20–30 second clips only as exceptional
+  simple establishing shots.
+- Added `scripts/plan_duration.py` for exact total allocation, dialogue
+  minimums, batch limits, 1–3 minute production chapters, retry reserve,
+  rhythm warnings, and JSON/Markdown reports.
+- Added the Muse Video 2 planning profile, duration-plan template, sample
+  input, planner tests, and integration into intake, pipeline, storyboard,
+  backend, brief, and shot-card guidance.
+
+
 ## 1.3.0 - 2026-12-17
 
 - Added mandatory external landscape research before concept lock when the

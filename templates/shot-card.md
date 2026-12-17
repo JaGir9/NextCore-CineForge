@@ -6,6 +6,9 @@
 - Shot:
 - Segment generate:
 - Durasi target:
+- Jenis adegan untuk perencana durasi:
+- Kompleksitas: low / normal / high
+- Batch/babak produksi:
 - Rasio aspek:
 - Backend:
 - Status: direncanakan / keyframe / generate / QC / diterima / ditolak

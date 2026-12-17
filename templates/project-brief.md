@@ -35,6 +35,9 @@
 - Resolusi master:
 - Frame rate:
 - Durasi target:
+- Mode kualitas/durasi: Mode Kualitas Maksimal Terarah
+- Rata-rata segment target: 10–12 detik
+- Cadangan generate ulang: 25%
 - Color space:
 - Audio: 48 kHz / channel:
 - Subtitle: terpisah / burned-in / keduanya
@@ -67,7 +70,7 @@
 
 - [ ] Konsep dan ending disetujui
 - [ ] Character bible disetujui
-- [ ] Storyboard/keyframe disetujui
+- [ ] Storyboard, rencana durasi, dan keyframe disetujui
 - [ ] Pilot scene tersulit lulus QC
 - [ ] Batch generate dan biaya disetujui
 - [ ] Picture lock disetujui
@@ -79,7 +82,8 @@
 | Risiko | Dampak | Mitigasi |
 |---|---|---|
 | Konsistensi wajah |  | Anchor, keyframe bersama, segment pendek |
-| Biaya generate |  | Pilot, preview batch, batas percobaan |
+| Biaya generate |  | Pilot, preview batch, batas percobaan, cadangan 25% |
+| Durasi/ritme |  | Perencana durasi, rata-rata 10–12 detik, babak 1–3 menit |
 | Audio/dialog |  | Stem terpisah, subtitle setelah picture lock |
 | Lisensi aset |  | Daftar sumber dan izin |
 | Templat/reused/tanpa nilai |  | Sidik jari, lima tes nilai tambah, audit channel |

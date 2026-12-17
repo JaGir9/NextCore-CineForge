@@ -65,6 +65,11 @@ sumber, dan keamanan monetisasi.
   entry-change-exit.
 - Baca [storyboard dan keyframe](references/storyboard-keyframes.md) untuk
   segment, cut, blocking, eyeline, keyframe bersama, match-cut, dan handle.
+- Baca [Mode Kualitas Maksimal Terarah](references/max-quality-duration-planning.md)
+  sebagai default kualitas: durasi segment menyesuaikan jenis adegan,
+  kompleksitas, dan dialog secara terarah, bukan random; rata-rata proyek
+  10–12 detik, batch dan babak produksi dihitung dengan
+  `scripts/plan_duration.py`.
 - Baca [prompt compiler](references/prompt-compiler.md) untuk mengubah shot
   card yang sama menjadi prompt Muse Video, Seedance, Kling, Veo, atau
   generator generik.
@@ -125,9 +130,14 @@ sumber, dan keamanan monetisasi.
    ukuran tubuh asli, bidang jarak, acuan skala, posisi kaki, jalur gerak,
    dan mode bidang terkunci/perspektif bergerak. Setujui anchor karakter
    sebelum storyboard final.
-5. Buat [storyboard](templates/storyboard.md) dan
-   [shot card](templates/shot-card.md). Segment generate umumnya 5–15 detik,
-   cut 2–5 detik, satu aksi utama dan satu gerakan kamera utama per shot.
+5. Buat [storyboard](templates/storyboard.md),
+   [shot card](templates/shot-card.md), dan
+   [rencana durasi](templates/duration-plan.md). Gunakan Mode Kualitas
+   Maksimal Terarah sebagai default: segment menyesuaikan adegan, rata-rata
+   proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5 detik, satu
+   aksi utama dan satu gerakan kamera utama per shot. Jalankan
+   `scripts/plan_duration.py` untuk alokasi total, batch, babak 1–3 menit,
+   dan cadangan generate ulang 25%.
 6. Rancang keyframe bersama. Bila scene berlanjut langsung, frame akhir
    scene N dan frame awal scene N+1 berasal dari file yang sama.
 7. Jalankan Gerbang A dan B sebelum memakai kredit video. Perbaiki naskah,
@@ -136,8 +146,9 @@ sumber, dan keamanan monetisasi.
    tangan memegang properti, gerakan cepat, dan sambungan ke scene berikut.
 9. Kompilasi [prompt pack](templates/prompt-pack.md) untuk backend terpilih.
    Tampilkan jumlah generate dan estimasi biaya sebelum batch berbayar.
-10. Generate segment, catat setiap take di
-    [take log](templates/take-log.md), dan jangan menimpa take lama.
+10. Generate segment per batch rencana durasi, QC batch itu sebelum lanjut,
+    catat setiap take di [take log](templates/take-log.md), dan jangan
+    menimpa take lama.
 11. QC setiap klip dengan frame awal, 10%, 25%, 50%, 75%, 90%, frame akhir,
     titik aksi, dan boundary sambungan. Untuk video pendek, edukasi anak,
     drama, dan scene berproperti penting, tambahkan contact sheet rapat

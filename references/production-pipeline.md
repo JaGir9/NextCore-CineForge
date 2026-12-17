@@ -9,8 +9,8 @@ Modul ini menjadi pengendali alur NextCore-CineForge. Pipeline bersifat modular:
 1. Satu pengendali alur, banyak modul. Jangan menjalankan aturan dari beberapa sumber yang saling bertabrakan.
 2. Setiap tahap menghasilkan artefak yang dapat diperiksa: brief, naskah, bible, storyboard, keyframe, prompt, take, timeline, laporan QC, dan file final.
 3. Gerbang persetujuan hanya pada konsep, karakter/gaya, storyboard/keyframe, batch berbiaya, dan hasil akhir.
-4. Mode hemat wajib untuk proyek baru: animatic atau pilot scene tersulit sebelum produksi penuh.
-5. Segment generate umumnya 5–15 detik; cut di dalamnya 2–5 detik. Segment lebih pendek dipakai untuk dialog close-up, pertarungan, banyak karakter, atau gerakan rumit.
+4. Mode Kualitas Maksimal Terarah adalah default kualitas. Animatic atau pilot scene tersulit wajib sebelum produksi penuh.
+5. Durasi segment menyesuaikan jenis adegan, kompleksitas, dan dialog secara terarah, bukan random. Target rata-rata proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5 detik. Segment rumit lebih pendek; 20–30 detik hanya pengecualian establishing sangat sederhana.
 6. Setiap segment dirancang dengan handle 0,5–1 detik bila memungkinkan agar editor mempunyai ruang memilih titik potong.
 7. Perubahan naskah setelah keyframe disetujui harus memicu penilaian dampak. Jangan diam-diam mengubah keadaan karakter, lokasi, atau properti.
 8. Semua file memakai nama bermakna dan ID stabil. Jangan mengandalkan nama acak dari backend.
@@ -40,7 +40,7 @@ Gerbang: persetujuan karakter dan gaya visual.
 ### Tahap 3 — Storyboard dan keyframe
 
 Masukan: naskah dan bible.  
-Keluaran: shot list, blocking, kamera, keyframe awal/akhir, transisi, dan rencana audio.  
+Keluaran: shot list, rencana durasi presisi, blocking, kamera, keyframe awal/akhir, transisi, batch, babak produksi, cadangan generate ulang, dan rencana audio.  
 Gerbang: persetujuan storyboard/keyframe sebelum generate video.
 
 ### Tahap 4 — Animatic / pilot
@@ -87,7 +87,7 @@ Gerbang: persetujuan hasil akhir.
 2. Selesaikan intake dan kunci brief.
 3. Tulis naskah serta daftar scene.
 4. Bangun character/art bible dan continuity ledger.
-5. Buat storyboard dan keyframe.
+5. Buat storyboard, rencana durasi dengan `scripts/plan_duration.py`, dan keyframe.
 6. Buat animatic untuk menguji timing.
 7. Pilih scene tersulit sebagai pilot.
 8. Compile prompt sesuai backend dan hitung biaya.
@@ -109,7 +109,7 @@ Gerbang: persetujuan hasil akhir.
 - [ ] Brief terkunci.
 - [ ] Naskah dan fungsi scene jelas.
 - [ ] Character/art bible disetujui.
-- [ ] Storyboard dan keyframe disetujui.
+- [ ] Storyboard, rencana durasi, dan keyframe disetujui.
 - [ ] Animatic atau pilot selesai.
 - [ ] Biaya batch disetujui.
 - [ ] Semua take mempunyai status QC.

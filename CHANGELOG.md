@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.1 - 2026-12-17
+
+- Added an explicit terminology map so Indonesian and English requests for
+  konten berulang/repetitive content, templat/template, generik/generic,
+  duplikat/near-duplicate, reused content, produksi massal, inauthentic
+  content, and low/no-value content all route to the same mandatory
+  ContentGuard audit.
+- Clarified in the main skill routing that scale continuity means fixed
+  physical size with apparent size following camera distance, using either
+  locked-plane or moving-perspective mode.
+
+
 ## 1.2.0 - 2026-12-17
 
 - Added ContentGuard Universal for child, family, teen, general, and adult

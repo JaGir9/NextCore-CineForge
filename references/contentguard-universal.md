@@ -14,6 +14,27 @@ alat audit produksi, bukan nasihat hukum dan bukan jaminan penerimaan
 monetisasi. Platform menilai konteks dan channel secara keseluruhan, kebijakan
 dapat berubah, dan pemegang hak dapat tetap mengajukan klaim.
 
+## Pemetaan istilah yang wajib dikenali
+
+Istilah berikut merujuk pada keluarga risiko yang sama dan semuanya harus
+memicu audit ContentGuard, apa pun bahasa atau ejaan yang dipakai pengguna:
+
+| Istilah pengguna/platform | Arti operasional dalam skill |
+|---|---|
+| konten berulang, repetitive content, repetitif | pola video terasa sama dan dapat saling menggantikan |
+| konten templat, template content | kerangka sama, hanya variabel kecil yang diganti |
+| konten generik, generic content | isi umum tanpa sudut pandang/kontribusi khas kreator |
+| reused content, konten dipakai ulang | materi sumber lain tanpa transformasi/nilai tambah berarti |
+| duplikat, hampir duplikat, duplicate/near-duplicate | isi/file/naskah/visual/audio/metadata sama atau hampir sama |
+| produksi massal, mass-produced content | banyak video berpola otomatis/AI sama dengan perubahan minimal |
+| tanpa nilai tambah, nilai rendah, tanpa nilai | penonton tidak mendapat informasi/cerita/emosi/keterampilan/hiburan baru yang berarti |
+| konten tidak autentik, inauthentic content | payung risiko untuk pola generik/berulang/produksi massal |
+| clickbait/spam/manipulasi engagement | metadata atau distribusi menyesatkan untuk memancing interaksi |
+
+Menyebut salah satu istilah di atas tidak cukup untuk menyatakan video aman
+atau berbahaya. Audit tetap menilai sidik jari, nilai tambah, hak sumber,
+konteks audiens, dan pola channel.
+
 ## Prinsip pengendali
 
 1. **Nilai dulu, format kemudian.** Setiap video harus dapat menjawab nilai

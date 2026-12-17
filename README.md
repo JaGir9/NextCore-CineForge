@@ -2,7 +2,7 @@
 
 **AI Film Production, Continuity, ContentGuard & QC Engine**
 
-Versi **1.2.0**
+Versi **1.2.1**
 
 NextCore CineForge adalah skill produksi film AI berbahasa Indonesia untuk
 film animasi, komik bergerak, drama vertikal, video stickman/faceless, dan
@@ -44,8 +44,9 @@ frame pertama sampai frame terakhir.
 9. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
    sebelum batch berbayar.
 10. **ContentGuard Universal.** Semua audiens dan genre diperiksa terhadap
-    konten templat, generik, repetitif, duplikat, reused content, dan tanpa
-    nilai tambah; hak cuplikan/aset, keselamatan audiens, kelayakan
+    konten berulang/repetitive, templat/template, generik/generic, repetitif,
+    duplikat/hampir duplikat, reused content, produksi massal, dan konten
+    tanpa nilai tambah/tanpa nilai; hak cuplikan/aset, keselamatan audiens, kelayakan
     pengiklan, metadata, pengungkapan AI realistis, dan sponsor diaudit dari
     ide sampai pra-upload. Perubahan kosmetik tidak dihitung sebagai
     transformasi.

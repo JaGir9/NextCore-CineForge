@@ -112,8 +112,12 @@ REQUIRED_PHRASES = {
         "blocker",
     ],
     "references/contentguard-universal.md": [
+        "konten berulang",
+        "repetitive content",
         "templat",
+        "generik",
         "reused content",
+        "produksi massal",
         "tes hapus sumber",
         "tes tukar variabel",
         "tes tonton berurutan",
@@ -187,11 +191,11 @@ def main() -> int:
         fail("skill.yaml name does not match folder")
     if "include_in_prompt: true" not in skill_yaml:
         fail("skill.yaml must include the skill in prompt")
-    if not re.search(r"^version:\s*1\.2\.0\s*$", skill_yaml, re.M):
-        fail("skill.yaml version must be 1.2.0")
+    if not re.search(r"^version:\s*1\.2\.1\s*$", skill_yaml, re.M):
+        fail("skill.yaml version must be 1.2.1")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    if "## 1.2.0 - 2026-12-17" not in changelog:
-        fail("CHANGELOG.md missing 1.2.0 entry")
+    if "## 1.2.1 - 2026-12-17" not in changelog:
+        fail("CHANGELOG.md missing 1.2.1 entry")
 
     for relative, phrases in REQUIRED_PHRASES.items():
         text = (ROOT / relative).read_text(encoding="utf-8").lower()

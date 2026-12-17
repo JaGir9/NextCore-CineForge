@@ -1,7 +1,7 @@
 name: nextcore_cineforge
 title: NextCore CineForge
-version: 1.2.0
-description: Produce animated films, motion comics, vertical short dramas, child/family education, general/adult drama, reviews, transformed compilations, and code-rendered videos with Indonesian-first direction, ContentGuard Universal originality/value-add/source-rights/monetization-safety audits, character and continuity locks, scale-perspective continuity, storyboard and shared keyframes, multi-backend prompt compilation for Muse Video, Seedance, Kling, Veo, or generic generators, take management, scene stitching, five-gate quality control, per-scene music/volume and subtitle finishing, failure repair, and platform delivery.
+version: 1.2.1
+description: Produce animated films, motion comics, vertical short dramas, child/family education, general/adult drama, reviews, transformed compilations, and code-rendered videos with Indonesian-first direction, ContentGuard Universal audits for repetitive/berulang, template/templat, generic/generik, duplicate, reused, mass-produced, and low/no-value content, plus originality, value-add, source-rights, and monetization safety, character and continuity locks, scale-perspective continuity, storyboard and shared keyframes, multi-backend prompt compilation for Muse Video, Seedance, Kling, Veo, or generic generators, take management, scene stitching, five-gate quality control, per-scene music/volume and subtitle finishing, failure repair, and platform delivery.
 category: Creation
 include_in_prompt: true
 skill_improvement:

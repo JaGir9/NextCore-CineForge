@@ -25,8 +25,9 @@ sumber, dan keamanan monetisasi.
 - Jangan menaruh password, API key, token sesi, atau data akun privat dalam
   prompt, project JSON, laporan, nama file, atau repository.
 - ContentGuard Universal adalah gerbang wajib dari ide sampai pra-upload
-  untuk semua audiens dan genre: cegah konten templat, generik, repetitif,
-  duplikat, reused content, dan tanpa nilai tambah; audit hak cuplikan/aset,
+  untuk semua audiens dan genre: cegah konten berulang (repetitive content), konten templat/template,
+  konten generik/generic, repetitif, duplikat/hampir duplikat,
+  reused content, produksi massal, dan konten tanpa nilai tambah/tanpa nilai; audit hak cuplikan/aset,
   keselamatan audiens, kelayakan pengiklan, metadata, pengungkapan AI
   realistis, dan sponsor. Perubahan kosmetik tidak dihitung sebagai nilai
   tambah. Baca [ContentGuard Universal](references/contentguard-universal.md)
@@ -74,8 +75,9 @@ sumber, dan keamanan monetisasi.
   untuk permanensi benda, kontak fisik, sebab-akibat gerakan, set terkunci,
   contact sheet rapat, klasifikasi keanehan, dan tangga perbaikannya.
 - Baca [kontinuitas skala dan perspektif](references/scale-perspective-continuity.md)
-  untuk mode bidang terkunci, perspektif bergerak, scale bible, dan blocker
-  tokoh tiba-tiba membesar/mengecil.
+  untuk aturan skala: ukuran tubuh asli tetap, ukuran terlihat mengikuti
+  jarak kamera, mode bidang terkunci, perspektif bergerak, scale bible, dan
+  blocker tokoh tiba-tiba membesar/mengecil.
 - Baca [audio, dialog, dan subtitle](references/audio-dialogue-subtitles.md)
   untuk stem, voice-over, ambience, peta musik per adegan, volume musik,
   ducking, loudness, dan subtitle.

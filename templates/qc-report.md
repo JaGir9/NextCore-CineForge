@@ -111,3 +111,15 @@ Isi hanya bila pemilik proyek menerima cacat secara eksplisit:
 | Karakter diam tidak ikut berbicara | PASS/WARN/FAIL |  |  |
 | Potongan tidak di tengah kata | PASS/WARN/FAIL |  |  |
 | Volume, ducking, SFX, subtitle selaras | PASS/WARN/FAIL |  |  |
+
+## Audit Multi-Bahasa Natural
+
+| Pemeriksaan | Hasil | Bukti | Perbaikan |
+|---|---|---|---|
+| Bahasa dan dialek sesuai brief versi | PASS/WARN/FAIL |  |  |
+| Lokalisasi natural, bukan kata per kata | PASS/WARN/FAIL |  |  |
+| Voice Bible per bahasa × karakter konsisten | PASS/WARN/FAIL |  |  |
+| Pengucapan sesuai kamus pengucapan | PASS/WARN/FAIL |  |  |
+| Intonasi native-like, tidak datar/robotik | PASS/WARN/FAIL |  |  |
+| Subtitle RTL/CJK terbaca dan sinkron | PASS/WARN/FAIL |  |  |
+| Metadata lokal dan ContentGuard versi bahasa | PASS/WARN/FAIL |  |  |

@@ -117,6 +117,16 @@ Versi bahasa atau format dapat sah bila konteks, audiens, penyajian, dan
 nilai barunya jelas serta haknya terpenuhi. Jangan menganggap perubahan bahasa
 atau rasio otomatis membuatnya menjadi karya baru untuk semua kebijakan.
 
+### ContentGuard versi dubbing dan bahasa
+
+Dubbing atau subtitle massal tanpa nilai lokal adalah risiko konten
+berulang, templat, generik, dan produksi massal. Setiap versi bahasa
+wajib mempunyai judul dan deskripsi yang dilokalkan, sidik jari konten
+tercatat, nilai lokal yang nyata untuk audiensnya, serta audit hak suara,
+musik, dan aset yang sama seperti versi utama. Mengubah bahasa saja
+tidak otomatis menjadi nilai tambah. Produksi versi bahasa mengikuti
+[Multi-Bahasa Natural Otomatis](multi-language-natural.md).
+
 ### Reused content
 
 Reused content adalah materi yang sudah ada di platform/sumber lain dan

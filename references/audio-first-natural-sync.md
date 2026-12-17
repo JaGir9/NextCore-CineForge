@@ -373,3 +373,17 @@ alternatif lebih sering.
 - [ ] Musik di-ducking dan subtitle mengikuti ucapan.
 - [ ] QC suara, ekspresi, bibir, sambungan, dan skala lulus.
 - [ ] Segment gagal diperbaiki tanpa membuang seluruh video.
+
+## 12. Multi-bahasa dan mode pemeran
+
+Audio-First berlaku untuk setiap versi bahasa dan setiap mode pemeran:
+solo satu karakter, narator saja, narator + karakter, ensemble banyak
+karakter, karakter sama dalam banyak bahasa, karakter anak/hewan, dialog
+tumpang tindih hanya bila perlu dan jelas, serta nyanyian mengikuti ritme
+dan gerakan bibir. Voice Bible dikunci per bahasa × karakter; identitas
+karakter dipertahankan lintas bahasa sedangkan aksen dan idiom natural
+di setiap bahasa. Naskah dilokalkan seperti penutur asli, bukan
+diterjemahkan kata per kata. Suara datar/robotik pada emosi penting
+adalah blocker di bahasa apa pun. Routing bahasa, registry, dialek,
+RTL/CJK, dan jalur bahasa belum didukung ada di
+[Multi-Bahasa Natural Otomatis](multi-language-natural.md).

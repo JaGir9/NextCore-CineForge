@@ -9,8 +9,10 @@ sumber, dan keamanan monetisasi.
 
 ## Aturan pengendali
 
-- Gunakan Bahasa Indonesia sebagai default untuk arahan, dialog, laporan,
-  dan persetujuan, kecuali brief proyek menentukan bahasa lain.
+- Gunakan Bahasa Indonesia sebagai default untuk arahan, laporan, dan
+  persetujuan. Bahasa dialog/narasi mengikuti bahasa target proyek;
+  perintah bahasa pengguna dirutekan otomatis oleh Multi-Bahasa Natural
+  Otomatis (lihat routing modul).
 - Kunci rasio aspek, orientasi, durasi target, gaya visual, dan platform
   tujuan sebelum membuat character sheet atau keyframe.
 - Minta persetujuan pada konsep, karakter, storyboard/keyframe, batch
@@ -92,6 +94,16 @@ sumber, dan keamanan monetisasi.
   sebagai default narator/dialog/lip-sync: Voice Bible tiap karakter,
   voice-over dibuat sebelum video, timing dialog menjadi patokan storyboard
   dan segment, handle dipotong mengikuti suara, serta QC intonasi dan bibir.
+- Baca [Multi-Bahasa Natural Otomatis](references/multi-language-natural.md)
+  bila pengguna menyebut bahasa target atau meminta banyak versi bahasa:
+  registry 25 bahasa voice-over Muse, routing otomatis, default dialek,
+  lokalisasi natural bukan kata per kata, Voice Bible per bahasa ×
+  karakter, mode pemeran solo/narator/ensemble/nyanyian, kamus
+  pengucapan, RTL Arab/Ibrani, subtitle CJK, jalur bahasa belum
+  didukung tanpa ganti diam-diam, dan QC native-like. Rencanakan versi
+  dengan `scripts/plan_language_versions.py`,
+  [brief versi bahasa](templates/language-version-brief.md), dan
+  [kamus pengucapan](templates/pronunciation-lexicon.md).
 - Baca [audio, dialog, dan subtitle](references/audio-dialogue-subtitles.md)
   untuk stem, ambience, peta musik per adegan, volume musik, ducking,
   loudness, dan subtitle.
@@ -110,7 +122,8 @@ sumber, dan keamanan monetisasi.
 
 1. Buat atau baca brief proyek dengan
    [template project brief](templates/project-brief.md). Catat tujuan,
-   audiens, genre, durasi, rasio, gaya, bahasa, backend yang tersedia,
+   audiens, genre, durasi, rasio, gaya, bahasa target dan versi bahasa,
+   mode pemeran, backend yang tersedia,
    anggaran generate, platform, tujuan monetisasi, dan sumber materi.
    Jalankan intake ContentGuard dan tulis nilai baru yang diterima penonton.
    Bila target platform diketahui dan pencarian tersedia, lakukan riset
@@ -129,13 +142,18 @@ sumber, dan keamanan monetisasi.
    luluskan lima tes nilai tambah. Audit semua
    cuplikan/aset pihak ketiga di
    [ledger sumber dan hak](templates/source-rights-ledger.md) sebelum produksi.
-4. Buat [character bible](templates/character-bible.md),
+4. Bila ada bahasa target atau banyak versi bahasa, jalankan
+   `scripts/plan_language_versions.py`, isi brief versi bahasa dan kamus
+   pengucapan setiap versi, dan cek registry dukungan suara saat
+   produksi. Bahasa belum didukung diberi tahu dan jalur alternatifnya
+   dipilih pengguna, bukan diganti diam-diam.
+5. Buat [character bible](templates/character-bible.md),
    [Voice Bible](templates/voice-bible.md) untuk narator dan setiap karakter,
    dan [continuity ledger](templates/continuity-ledger.md), termasuk scale bible:
    ukuran tubuh asli, bidang jarak, acuan skala, posisi kaki, jalur gerak,
    dan mode bidang terkunci/perspektif bergerak. Setujui anchor karakter
    sebelum storyboard final.
-5. Untuk narator/dialog/lip-sync, buat voice-over per karakter dan per baris
+6. Untuk narator/dialog/lip-sync, buat voice-over per karakter dan per baris
    lebih dulu, ukur timingnya di
    [ledger timing dialog](templates/dialogue-timing-ledger.md), dan jalankan
    `scripts/plan_voice_timing.py` bila datanya JSON. Buat
@@ -148,36 +166,36 @@ sumber, dan keamanan monetisasi.
    aksi utama dan satu gerakan kamera utama per shot. Jalankan
    `scripts/plan_duration.py` untuk alokasi total, batch, babak 1–3 menit,
    dan cadangan generate ulang 25%.
-6. Rancang keyframe bersama. Bila scene berlanjut langsung, frame akhir
+7. Rancang keyframe bersama. Bila scene berlanjut langsung, frame akhir
    scene N dan frame awal scene N+1 berasal dari file yang sama.
-7. Jalankan Gerbang A dan B sebelum memakai kredit video. Perbaiki naskah,
+8. Jalankan Gerbang A dan B sebelum memakai kredit video. Perbaiki naskah,
    aset, storyboard, dan keyframe yang gagal lebih dulu.
-8. Uji scene/dialog tersulit sebagai pilot: misalnya close-up dialog, dua
+9. Uji scene/dialog tersulit sebagai pilot: misalnya close-up dialog, dua
    karakter bergantian berbicara, emosi berubah, tangan memegang properti,
    gerakan cepat, dan sambungan ke scene berikut.
-9. Kompilasi [prompt pack](templates/prompt-pack.md) untuk backend terpilih.
+10. Kompilasi [prompt pack](templates/prompt-pack.md) untuk backend terpilih.
    Tampilkan jumlah generate dan estimasi biaya sebelum batch berbayar.
-10. Generate segment per batch rencana durasi, QC batch itu sebelum lanjut,
+11. Generate segment per batch rencana durasi, QC batch itu sebelum lanjut,
     catat setiap take di [take log](templates/take-log.md), dan jangan
     menimpa take lama.
-11. QC setiap klip dengan frame awal, 10%, 25%, 50%, 75%, 90%, frame akhir,
+12. QC setiap klip dengan frame awal, 10%, 25%, 50%, 75%, 90%, frame akhir,
     titik aksi, dan boundary sambungan. Untuk video pendek, edukasi anak,
     drama, dan scene berproperti penting, tambahkan contact sheet rapat
     minimal 2 frame per detik dan periksa permanensi setiap benda penting
     antarframe. Gunakan laporan per scene.
-12. Normalisasi take terpilih ke mezzanine yang sama: resolusi, CFR,
+13. Normalisasi take terpilih ke mezzanine yang sama: resolusi, CFR,
     timebase, pixel format, color space, timestamp, dan audio 48 kHz.
-13. Susun [edit decision list](templates/edit-decision-list.json), potong
+14. Susun [edit decision list](templates/edit-decision-list.json), potong
     handle mengikuti timeline suara pada jeda/gerakan/ekspresi (bukan tengah
     kata), pilih transisi berdasarkan hubungan scene, lalu rakit assembly awal.
-14. QC sambungan dan urutan scene. Periksa identitas, pakaian, properti,
+15. QC sambungan dan urutan scene. Periksa identitas, pakaian, properti,
     cahaya, arah gerak, eyeline, ritme, dialog, ambience, dan frame duplikat.
-15. Selesaikan audio stems berdasarkan
+16. Selesaikan audio stems berdasarkan
     [peta musik per adegan](templates/music-cue-sheet.md): musik dirancang
     sebelum produksi, disesuaikan per adegan, lalu dipotong, di-ducking, dan
     disamakan volumenya saat penggabungan. Selesaikan subtitle, loudness,
     dan color finishing.
-16. Decode dan tonton master penuh. Ulangi cek lanskap singkat bila tren
+17. Decode dan tonton master penuh. Ulangi cek lanskap singkat bila tren
     bergerak cepat, produksi lama, atau judul/thumbnail berubah. Jalankan audit pra-upload
     [ContentGuard](templates/contentguard-audit.md) pada video dan channel,
     termasuk audiens, hak, metadata, pengungkapan AI realistis, dan sponsor.
@@ -249,6 +267,10 @@ sumber, dan keamanan monetisasi.
 - `scripts/normalize_clip.py` membuat mezzanine seragam.
 - `scripts/assemble_timeline.py` merakit EDL hard cut dan crossfade.
 - `scripts/score_qc.py` menghitung skor berbobot dan blocker override.
+- `scripts/plan_language_versions.py` memvalidasi bahasa target terhadap
+  registry 25 bahasa, memberi default dialek, arah tulisan, aturan
+  subtitle, folder versi, Voice ID per bahasa × karakter, serta WARN dan
+  jalur alternatif untuk bahasa belum didukung.
 - `scripts/plan_voice_timing.py` menghitung timeline dialog, jeda, handle,
   segment, konsistensi Voice ID, dan risiko lip-sync.
 - `scripts/audit_content_similarity.py` membandingkan sidik jari judul,
@@ -305,3 +327,22 @@ reaksi pendengar bila perlu, lalu QC suara, bibir, ekspresi, musik, dan
 subtitle. Jangan membuat video dialog dulu lalu memaksa voice-over masuk.
 Pengecualian visual-first hanya untuk pemandangan/dokumenter/montase tanpa
 karakter berbicara dan harus dicatat dalam brief.
+
+## Multi-Bahasa Natural Otomatis
+
+Pengguna cukup menyebut bahasa target, misalnya “buat versi Jepang” atau
+“multi-bahasa: Indonesia, Korea, Mandarin”. Agen merutekan perintah itu
+otomatis: cek registry 25 bahasa voice-over Muse saat produksi,
+lokalisasi naskah seperti penutur asli (bukan kata per kata), kunci Voice
+Bible per bahasa × karakter dan kamus pengucapan, pilot baris tersulit,
+voice-over per karakter/per baris sebelum video, timing dan subtitle
+dihitung per versi, metadata dilokalkan, lalu QC native-like dan
+ContentGuard versi bahasa. Mode pemeran mencakup solo satu karakter,
+narator saja, narator + karakter, ensemble banyak karakter, karakter
+sama dalam banyak bahasa, karakter anak/hewan, dialog tumpang tindih
+hanya bila perlu dan jelas, serta nyanyian mengikuti ritme dan bibir.
+Suara datar/robotik pada emosi penting adalah blocker. Bahasa yang belum
+didukung, misalnya Rusia, tidak diganti diam-diam: beri tahu pengguna dan
+tawarkan subtitle bahasa target, rekaman manusia, TTS eksternal, atau
+menunggu dukungan. Detailnya ada di
+[Multi-Bahasa Natural Otomatis](references/multi-language-natural.md).

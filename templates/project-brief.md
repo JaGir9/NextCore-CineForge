@@ -105,3 +105,15 @@ Proyek selesai bila master final lulus QC lima gerbang dan ContentGuard, tidak m
 - Risiko lip-sync:
 - Pilot dialog tersulit:
 - Alasan visual-first bila dipakai:
+
+## Multi-Bahasa Natural Otomatis
+
+- Bahasa target dan versi bahasa:
+- Audiens/negara setiap versi:
+- Dialek/aksen setiap versi:
+- Mode pemeran: solo / narator saja / narator + karakter / ensemble
+- Karakter anak/hewan dan nyanyian:
+- Status registry dan jalur bahasa belum didukung:
+- Brief versi bahasa dan kamus pengucapan:
+- Pilot baris tersulit setiap bahasa:
+- Nilai lokal dan sidik jari ContentGuard setiap versi:

@@ -133,3 +133,16 @@ timing tersedia. Bila suara final berubah durasi atau emosi secara berarti,
 hitung ulang segment, shot, handle, musik, dan subtitle sebelum generate
 berbayar. Segment gagal lip-sync diperbaiki sendiri melalui trim, reaksi,
 insert, sudut alternatif, pemecahan dialog, atau generate ulang segment.
+
+## Gerbang multi-bahasa
+
+Setiap versi bahasa adalah jalur produksi sendiri: brief versi bahasa,
+lokalisasi natural, Voice Bible per bahasa × karakter, kamus pengucapan,
+pilot baris tersulit, voice-over per karakter/per baris, timing, subtitle,
+metadata, QC native-like, dan ContentGuard versi bahasa dihitung per
+versi. Satu visual dasar hanya dipakai ulang bila timing setiap bahasa
+tetap sinkron. Folder versi memakai kode bahasa (`id/`, `en/`, `ja/`,
+`ar/`) agar file tidak tertukar. Bahasa belum didukung berhenti di status
+WARN dengan jalur alternatif pilihan pengguna, bukan diganti diam-diam.
+Detailnya ada di
+[Multi-Bahasa Natural Otomatis](multi-language-natural.md).

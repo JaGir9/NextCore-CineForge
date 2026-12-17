@@ -1,6 +1,9 @@
 # Voice Bible
 
-Gunakan satu kartu untuk narator dan satu kartu untuk setiap karakter.
+Gunakan satu kartu untuk narator dan satu kartu untuk setiap karakter,
+untuk setiap versi bahasa (Voice Bible per bahasa × karakter). Karakter
+yang sama dalam bahasa berbeda mempertahankan identitas suara, sedangkan
+aksen dan idiomnya natural di setiap bahasa.
 Suara dasar dikunci sebelum voice-over dan storyboard final.
 
 ## Identitas
@@ -20,8 +23,12 @@ Suara dasar dikunci sebelum voice-over dan storyboard final.
 - Jenis suara:
 - Tinggi-rendah suara:
 - Warna suara:
-- Bahasa:
+- Bahasa dan kode bahasa:
 - Aksen/dialek:
+- Mode pemeran: solo / narator saja / narator + karakter / ensemble
+- Jenis karakter: dewasa / anak / hewan
+- Voice ID versi bahasa ini:
+- Kamus pengucapan versi bahasa ini:
 - Tempo dasar:
 - Rentang tempo emosi:
 - Volume/level acuan:
@@ -84,3 +91,10 @@ Suara dasar dikunci sebelum voice-over dan storyboard final.
 - [ ] Pengucapan nama dan istilah benar.
 - [ ] Tempo tidak terburu-buru.
 - [ ] Contoh acuan disetujui sebelum produksi penuh.
+
+## Konsistensi lintas bahasa
+
+- Voice ID bahasa lain untuk karakter yang sama:
+- Ciri identitas yang dipertahankan lintas bahasa:
+- Aksen/idiom yang memang berbeda per bahasa:
+- Pilot baris tersulit bahasa ini: lulus / belum

@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.6.0 - 2026-12-18
+
+- Added Multi-Bahasa Natural Otomatis: a language command such as
+  "buat versi Jepang" or "multi-bahasa: Indonesia, Korea, Mandarin"
+  automatically routes registry checks, dialect defaults, native-like
+  localization (never word-for-word translation), per-language x
+  character Voice Bible, pronunciation lexicon, hardest-line pilot,
+  per-version timing/subtitles/metadata, native-like QC, and
+  ContentGuard language-version audits.
+- Added the 25-language Muse voice-over registry recorded 2026-12-17
+  with a production-time recheck rule, dialect defaults (en-US, Arabic
+  MSA, Mandarin, Latin-American Spanish, pt-BR, and others), RTL
+  Arabic/Hebrew handling, CJK phrase-based subtitle rules, and an
+  explicit unsupported-language route (for example Russian) that warns
+  and offers alternatives instead of silently substituting a language.
+- Added cast modes for solo character, narrator only, narrator plus
+  characters, ensemble, the same character across languages, child and
+  animal characters, necessary-and-clear overlapping dialogue, and
+  singing that follows rhythm and lip movement. Flat or robotic delivery
+  on important emotion remains a blocker.
+- Added `references/multi-language-natural.md`, language-version brief
+  and pronunciation-lexicon templates, a worked multi-language plan
+  example, `scripts/plan_language_versions.py` with PASS/WARN/FAIL
+  registry validation and JSON/Markdown reports, and planner tests.
+- Integrated language routing into the main workflow, intake, pipeline,
+  audio-first sync, audio/subtitles, ContentGuard, five-gate QC, brief,
+  Voice Bible, dialogue timing ledger, and QC report guidance.
+
 ## 1.5.0 - 2026-12-17
 
 - Added Audio-First Natural Sync as the recommended default for narrator,

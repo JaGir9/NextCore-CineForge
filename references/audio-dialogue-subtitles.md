@@ -205,3 +205,14 @@ karakter dikunci, voice-over dibuat per karakter/per baris sebelum video,
 timing dialog menjadi patokan storyboard dan segment, handle dipotong
 mengikuti suara, dan QC memeriksa intonasi, ekspresi, serta gerakan bibir.
 Jangan mengandalkan audio bawaan generate sebagai dialog utama.
+
+## Multi-bahasa, RTL, dan CJK
+
+Subtitle dan teks layar dibuat per versi bahasa mengikuti ucapan versi
+itu. Arab dan Ibrani dirender kanan-ke-kiri (RTL) dengan font yang
+mendukung aksaranya; urutan angka, nama Latin, dan tanda baca campuran
+diperiksa agar tidak terbalik visual. Jepang, Mandarin, dan Korea
+dipotong per frasa makna dengan batas karakter per baris lebih pendek.
+Nama dan istilah mengikuti kamus pengucapan versi bahasa itu, bukan ejaan
+bahasa sumber. Routing lengkapnya ada di
+[Multi-Bahasa Natural Otomatis](multi-language-natural.md).

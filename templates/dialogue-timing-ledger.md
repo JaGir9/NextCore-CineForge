@@ -7,7 +7,10 @@ subtitle. Perbarui ledger setiap kali dialog atau suara final berubah.
 
 - Judul:
 - Episode/versi:
-- Bahasa dialog:
+- Bahasa dialog dan kode bahasa:
+- Dialek/aksen:
+- Mode pemeran:
+- Folder versi bahasa:
 - Voice Bible versi:
 - Target durasi:
 - Backend video:

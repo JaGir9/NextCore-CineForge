@@ -39,6 +39,7 @@ REQUIRED_FILES = [
     "references/external-landscape-scan.md",
     "references/max-quality-duration-planning.md",
     "references/audio-first-natural-sync.md",
+    "references/multi-language-natural.md",
     "references/audio-dialogue-subtitles.md",
     "references/failure-repair.md",
     "references/combat-cultivation.md",
@@ -64,10 +65,13 @@ REQUIRED_FILES = [
     "templates/duration-plan.md",
     "templates/voice-bible.md",
     "templates/dialogue-timing-ledger.md",
+    "templates/language-version-brief.md",
+    "templates/pronunciation-lexicon.md",
     "examples/README.md",
     "examples/pilot-project.json",
         "examples/sample-duration-plan.json",
     "examples/sample-voice-timing.json",
+    "examples/sample-multi-language-plan.json",
     "examples/sample-storyboard.md",
     "examples/sample-qc-report.md",
     "examples/sample-contentguard-audit.md",
@@ -84,10 +88,12 @@ REQUIRED_FILES = [
     "scripts/audit_content_similarity.py",
     "scripts/plan_duration.py",
     "scripts/plan_voice_timing.py",
+    "scripts/plan_language_versions.py",
     "tests/test_scripts.py",
     "tests/test_contentguard.py",
     "tests/test_duration_planner.py",
     "tests/test_voice_timing.py",
+    "tests/test_language_versions.py",
 ]
 
 REQUIRED_PHRASES = {
@@ -114,6 +120,9 @@ REQUIRED_PHRASES = {
         "Audio-First Natural Sync",
         "Voice Bible",
         "voice-over per karakter",
+        "Multi-Bahasa Natural Otomatis",
+        "per bahasa × karakter",
+        "solo satu karakter",
     ],
     "references/qc-five-gates.md": [
         "Gerbang 1",
@@ -183,6 +192,19 @@ REQUIRED_PHRASES = {
         "handle",
         "blocker",
     ],
+    "references/multi-language-natural.md": [
+        "Multi-Bahasa Natural Otomatis",
+        "25 bahasa",
+        "bukan kata per kata",
+        "per bahasa × karakter",
+        "solo satu karakter",
+        "narator saja",
+        "ensemble",
+        "kanan-ke-kiri",
+        "Rusia",
+        "tidak diganti diam-diam",
+        "blocker",
+    ],
     "references/audio-dialogue-subtitles.md": [
         "peta musik per adegan",
         "16–20%",
@@ -234,11 +256,11 @@ def main() -> int:
         fail("skill.yaml name does not match folder")
     if "include_in_prompt: true" not in skill_yaml:
         fail("skill.yaml must include the skill in prompt")
-    if not re.search(r"^version:\s*1\.5\.0\s*$", skill_yaml, re.M):
-        fail("skill.yaml version must be 1.5.0")
+    if not re.search(r"^version:\s*1\.6\.0\s*$", skill_yaml, re.M):
+        fail("skill.yaml version must be 1.6.0")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    if "## 1.5.0 - 2026-12-17" not in changelog:
-        fail("CHANGELOG.md missing 1.5.0 entry")
+    if "## 1.6.0 - 2026-12-18" not in changelog:
+        fail("CHANGELOG.md missing 1.6.0 entry")
 
     for relative, phrases in REQUIRED_PHRASES.items():
         text = (ROOT / relative).read_text(encoding="utf-8").lower()
@@ -261,6 +283,7 @@ def main() -> int:
         "templates/edit-decision-list.json",
         "examples/pilot-project.json",
         "examples/sample-duration-plan.json",
+        "examples/sample-multi-language-plan.json",
         "schemas/project.schema.json",
     ]:
         try:

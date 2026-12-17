@@ -110,3 +110,16 @@ dialog menjadi patokan storyboard dan segment, lalu handle dipotong
 mengikuti suara. Visual-first hanya untuk pemandangan, dokumenter, atau
 montase tanpa karakter berbicara; alasan pengecualian dicatat dalam brief.
 Detailnya ada di [Audio-First Natural Sync](audio-first-natural-sync.md).
+
+## Multi-Bahasa Natural Otomatis
+
+Bila pengguna menyebut bahasa target atau meminta banyak versi bahasa,
+intake mencatat bahasa, audiens/negara, dialek bila disebut, mode
+pemeran (solo satu karakter, narator saja, narator + karakter, ensemble,
+karakter anak/hewan, nyanyian), dan daftar pembicara. Jalankan
+`scripts/plan_language_versions.py` dan cek registry 25 bahasa voice-over
+Muse saat produksi. Bahasa belum didukung, misalnya Rusia, diberi tahu
+dan jalur alternatifnya dipilih pengguna; jangan mengganti bahasa
+diam-diam. Setiap versi memakai brief versi bahasa, Voice Bible per
+bahasa × karakter, dan kamus pengucapan sendiri. Detailnya ada di
+[Multi-Bahasa Natural Otomatis](multi-language-natural.md).

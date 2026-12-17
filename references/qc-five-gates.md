@@ -268,3 +268,15 @@ karakter diam yang ikut menggerakkan mulut, potongan di tengah kata, volume
 antar-karakter, ducking musik, subtitle, dan sambungan scene. Suara tertukar,
 intonasi datar pada emosi penting, bibir tidak mengikuti kalimat, atau dialog
 terpotong adalah blocker walaupun skor total tinggi.
+
+## QC Multi-Bahasa Natural
+
+Setiap versi bahasa lulus QC native-like sendiri: tata bahasa dan idiom
+penutur asli, kesopanan, pengucapan sesuai kamus pengucapan, intonasi dan
+emosi natural, identitas suara per bahasa × karakter, gerakan bibir,
+subtitle RTL/CJK yang terbaca dan sinkron, serta metadata lokal. Suara
+datar/robotik pada emosi penting, suara tertukar, pengucapan nama penting
+salah, subtitle kanan-ke-kiri terbalik, dan metadata menyesatkan adalah
+blocker versi itu. Kegagalan satu bahasa tidak membatalkan versi lain
+yang sudah lulus. Detailnya ada di
+[Multi-Bahasa Natural Otomatis](multi-language-natural.md).

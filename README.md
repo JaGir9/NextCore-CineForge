@@ -2,7 +2,7 @@
 
 **AI Film Production, Continuity, ContentGuard & QC Engine**
 
-Versi **1.5.0**
+Versi **1.6.0**
 
 NextCore CineForge adalah skill produksi film AI berbahasa Indonesia untuk
 film animasi, komik bergerak, drama vertikal, video stickman/faceless, dan
@@ -32,16 +32,22 @@ frame pertama sampai frame terakhir.
    rata-rata proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5
    detik, batch dan babak 1–3 menit dihitung presisi, serta cadangan
    generate ulang 25%.
-7. **Audio-First Natural Sync.** Voice Bible narator dan setiap karakter
+7. **Multi-Bahasa Natural Otomatis.** Pengguna cukup menyebut bahasa
+   target; skill merutekan registry 25 bahasa voice-over Muse, default
+   dialek, lokalisasi natural, Voice Bible per bahasa × karakter, mode
+   pemeran solo sampai ensemble dan nyanyian, kamus pengucapan, subtitle
+   RTL/CJK, metadata lokal, QC native-like, dan jalur bahasa belum
+   didukung tanpa ganti diam-diam.
+8. **Audio-First Natural Sync.** Voice Bible narator dan setiap karakter
    dikunci, voice-over dibuat per karakter/per baris sebelum video, timing
    dialog menjadi patokan storyboard dan segment, lalu klip diberi handle
    dan dipotong mengikuti suara agar intonasi, ekspresi, gerakan bibir,
    musik, dan subtitle selaras natural.
-6. **Handle editing.** Klip direncanakan memiliki cadangan 0,5–1 detik di
+9. **Handle editing.** Klip direncanakan memiliki cadangan 0,5–1 detik di
    awal dan akhir bila backend mendukung.
-8. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
+10. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
    sambungan/urutan scene, dan hasil akhir.
-9. **Blocker mengalahkan skor.** Wajah berganti, jari tambahan yang jelas,
+11. **Blocker mengalahkan skor.** Wajah berganti, jari tambahan yang jelas,
    properti penting muncul/hilang/berpindah sendiri, tubuh melayang atau
    menembus benda, dialog salah, atau sambungan rusak wajib diperbaiki
    berapa pun skor totalnya. Modul
@@ -49,9 +55,9 @@ frame pertama sampai frame terakhir.
    mewajibkan permanensi benda, kontak fisik benar, sebab-akibat gerakan,
    set terkunci untuk scene berisiko, dan contact sheet rapat minimal
    2 frame per detik untuk video pendek/properti penting.
-10. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
+12. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
    sebelum batch berbayar.
-11. **ContentGuard Universal.** Semua audiens dan genre diperiksa terhadap
+13. **ContentGuard Universal.** Semua audiens dan genre diperiksa terhadap
     konten berulang/repetitive, templat/template, generik/generic, repetitif,
     duplikat/hampir duplikat, reused content, produksi massal, dan konten
     tanpa nilai tambah/tanpa nilai; hak cuplikan/aset, keselamatan audiens, kelayakan
@@ -60,13 +66,13 @@ frame pertama sampai frame terakhir.
     di platform target dan sosial media relevan untuk menganalisis kejenuhan
     dan merancang diferensiasi substansial. Perubahan kosmetik tidak dihitung sebagai
     transformasi.
-12. **Skala perspektif terkunci.** Ukuran tubuh asli tokoh tetap; ukuran
+14. **Skala perspektif terkunci.** Ukuran tubuh asli tokoh tetap; ukuran
     terlihat hanya berubah bertahap karena jarak kamera atau framing.
     Edukasi anak/mainan memakai mode bidang terkunci sebagai default.
-13. **Musik per adegan.** Musik dirancang sebelum produksi, disesuaikan per
+15. **Musik per adegan.** Musik dirancang sebelum produksi, disesuaikan per
     adegan, lalu dipotong, di-ducking, dan disamakan volumenya saat
     penggabungan agar narasi/dialog tetap jelas.
-14. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
+16. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
     dikompilasi untuk Muse Video, Seedance, Kling, Veo, generator generik,
     animatic, atau render kode.
 
@@ -151,6 +157,7 @@ python3 scripts/audit_content_similarity.py ./contentguard/fingerprints.json --m
 python3 scripts/plan_duration.py ./rencana-durasi.json --markdown-output ./rencana-durasi-hasil.md
 python3 scripts/plan_duration.py --target-minutes 30 --mode quality
 python3 scripts/plan_voice_timing.py ./examples/sample-voice-timing.json --markdown-output ./voice-timing.md
+python3 scripts/plan_language_versions.py ./examples/sample-multi-language-plan.json --format markdown
 ```
 
 Gunakan `--help` pada setiap script untuk opsi lengkap.
@@ -208,3 +215,23 @@ dipaksa menerima voice-over. Detailnya ada di
 [Audio-First Natural Sync](references/audio-first-natural-sync.md), dengan
 [template Voice Bible](templates/voice-bible.md) dan
 [ledger timing dialog](templates/dialogue-timing-ledger.md).
+
+## Multi-Bahasa Natural Otomatis
+
+Satu proyek dapat dibuat dalam satu atau banyak bahasa target hanya dari
+perintah bahasa, misalnya “buat versi Jepang” atau “multi-bahasa:
+Indonesia, Korea, Mandarin”. Registry awalnya 25 bahasa voice-over Muse
+per 17 Desember 2026 dan wajib dicek ulang saat produksi. Setiap versi
+dilokalkan seperti naskah penutur asli, memakai Voice Bible per bahasa ×
+karakter, kamus pengucapan, pilot baris tersulit, timing dan subtitle per
+versi (termasuk RTL Arab/Ibrani dan pemotongan frasa CJK), metadata lokal,
+QC native-like, dan ContentGuard versi dubbing. Mode pemeran mencakup
+solo satu karakter, narator saja, narator + karakter, ensemble, karakter
+sama dalam banyak bahasa, karakter anak/hewan, dialog tumpang tindih
+hanya bila perlu, dan nyanyian. Bahasa belum didukung seperti Rusia
+diberi status WARN dan jalur alternatif, tidak diganti diam-diam.
+Detailnya ada di
+[Multi-Bahasa Natural Otomatis](references/multi-language-natural.md),
+dengan [brief versi bahasa](templates/language-version-brief.md),
+[kamus pengucapan](templates/pronunciation-lexicon.md), dan
+`scripts/plan_language_versions.py`.

@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.0 - 2026-12-17
+
+- Added mandatory external landscape research before concept lock when the
+  target platform is known and search is available: query the target platform
+  and relevant social media by title/hook, audience-language and English
+  topic, mechanism/format, distinctive objects, and synonyms.
+- Added saturation and similarity analysis for roughly 10–20 relevant
+  results, green/yellow/red/grey classification, external fingerprint
+  comparison, substantive differentiation planning, and a pre-upload recheck
+  for fast-moving trends or changed title/thumbnail.
+- Added explicit limits: no search result does not prove an idea has never
+  existed, and unavailable search must be marked WARN/unverified rather than
+  claimed as checked.
+- Added the external landscape scan reference and template, integrated into
+  the main workflow, ContentGuard audit, and fingerprint ledger.
+
+
 ## 1.2.1 - 2026-12-17
 
 - Added an explicit terminology map so Indonesian and English requests for

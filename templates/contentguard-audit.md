@@ -16,6 +16,18 @@
 - Riwayat klaim/teguran channel yang relevan:
 - Kebijakan resmi yang diperiksa dan tanggalnya:
 
+## Riset lanskap platform
+
+- Tanggal pencarian:
+- Platform yang dicek:
+- Kueri utama:
+- Jumlah sampel relevan:
+- Pola jenuh yang ditemukan:
+- Sampel eksternal paling mirip:
+- Diferensiasi substansial:
+- Klasifikasi: hijau / kuning / merah / abu-abu belum terverifikasi
+- Laporan riset:
+
 ## Nilai baru
 
 Satu kalimat alasan menonton:
@@ -62,6 +74,7 @@ Kontribusi kreator yang terlihat/terdengar:
 | Spam/clickbait/manipulasi engagement | ya/tidak | PASS/WARN/FAIL |  |
 | Fakta/misinformasi/topik sensitif | ya/tidak | PASS/WARN/FAIL |  |
 | Dubbing/reupload/remix/live/komunitas | ya/tidak | PASS/WARN/FAIL |  |
+| Riset lanskap platform target/sosial media | ya/tidak | PASS/WARN/FAIL |  |
 | Judul/thumbnail/deskripsi/tag/komentar/tautan | ya/tidak | PASS/WARN/FAIL |  |
 
 ## Simulasi reviewer

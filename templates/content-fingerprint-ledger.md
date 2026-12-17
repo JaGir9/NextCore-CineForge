@@ -17,6 +17,12 @@ tanpa menjadi templat, generik, repetitif, atau hampir duplikat.
 |---|---|---|---|---|---|---|---|---|---|---|
 | VID-001 |  |  |  |  |  |  |  |  |  |  |
 
+## Perbandingan eksternal
+
+| Ide kita | Sampel platform/URL | Persamaan substansial | Diferensiasi substansial | Klasifikasi | Status |
+|---|---|---|---|---|---|
+| VID-002 | YouTube/TikTok/Instagram/Facebook: |  |  | hijau/kuning/merah/abu-abu | PASS/WARN/FAIL |
+
 ## Perbandingan dengan video sebelumnya
 
 | Video baru | Dibandingkan dengan | Persamaan substansial | Perubahan substansial | Perubahan kosmetik saja | Status |
@@ -32,6 +38,7 @@ tanpa menjadi templat, generik, repetitif, atau hampir duplikat.
 - [ ] Tes kontribusi kreator terlihat/terdengar jelas
 - [ ] Minimal tiga perubahan substansial atau alasan variasi yang kuat tercatat
 - [ ] Judul dan thumbnail rangkaian tidak terlihat seperti salinan
+- [ ] Riset lanskap platform target selesai atau ditandai WARN belum terverifikasi
 
 ## Keputusan
 

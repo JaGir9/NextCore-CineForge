@@ -178,7 +178,11 @@ Catat sidik jari setiap video di
 - hasil akhir, kesimpulan, atau pelajaran yang diterapkan;
 - sumber dan proporsi materi pihak ketiga.
 
-Bandingkan dengan video sebelumnya dan referensi inspirasi. Sebagai aturan
+Bandingkan dengan video channel sendiri, referensi inspirasi, dan sampel
+lanskap eksternal paling mirip dari platform target/sosial media relevan.
+Riset eksternal wajib sebelum konsep dikunci bila pencarian tersedia;
+detail kueri, sampel, klasifikasi kejenuhan, dan batas kesimpulannya ada di
+[riset lanskap platform](external-landscape-scan.md). Sebagai aturan
 produksi internal, cari minimal **tiga perubahan substansial** dari sumbu
 berikut: masalah, mekanisme/metode, sudut pandang, keputusan tokoh, struktur
 beat, konteks penerapan, hasil akhir, atau nilai yang diajarkan. Angka tiga
@@ -208,6 +212,8 @@ Sebelum generate/produksi:
 - Tulis nilai baru dan sudut pandang asli dalam satu-dua kalimat.
 - Bedakan inspirasi umum dari menyalin ekspresi khas karya lain: dialog,
   adegan, desain tokoh, lelucon, urutan beat, atau thumbnail.
+- Lakukan riset lanskap platform target sebelum konsep dikunci dan catat
+  kueri, tanggal, sampel, pola jenuh, serta diferensiasi substansial.
 - Periksa apakah ide hanya mengejar tren tanpa kontribusi khas.
 - Pastikan hook dan thumbnail menjanjikan isi yang benar-benar ada.
 - Periksa fakta, angka, istilah, pengucapan, dan keamanan instruksi.
@@ -361,7 +367,8 @@ Blocker contoh:
 
 - cuplikan utama tanpa dasar hak yang jelas;
 - kompilasi tanpa komentar/transformasi berarti;
-- video hampir identik dengan video sebelumnya;
+- video hampir identik dengan video sebelumnya atau sampel eksternal;
+- konsep menyalin ekspresi khas karya lain atau format jenuh tanpa diferensiasi substansial;
 - nilai tambah tidak dapat dijelaskan;
 - konten anak berisi tema dewasa/berbahaya atau iklan terselubung;
 - peniruan wajah/suara/branding yang menyesatkan;
@@ -372,20 +379,24 @@ Blocker contoh:
 ## Alur audit wajib
 
 1. **Intake:** profil audiens, genre, platform, tujuan, sumber, dan risiko.
-2. **Ide:** nilai baru, sudut pandang, dan perbandingan referensi.
-3. **Sidik jari:** catat dan bandingkan dengan video sebelumnya.
-4. **Naskah:** tes nilai tambah, fakta, keamanan, dan janji metadata.
-5. **Sumber/hak:** audit setiap aset dan cuplikan sebelum produksi.
-6. **Produksi:** periksa pengulangan visual, audio, naskah, aset, dan pola seri.
-7. **Pra-upload:** simulasi reviewer pada video dan channel; siapkan judul,
+2. **Riset lanskap:** cari ide/format serupa di platform target dan sosial
+   media relevan; analisis kejenuhan, kemiripan, dan peluang diferensiasi.
+3. **Ide:** nilai baru, sudut pandang, dan perbandingan referensi.
+4. **Sidik jari:** catat dan bandingkan dengan video channel sendiri serta
+   sampel eksternal paling mirip.
+5. **Naskah:** tes nilai tambah, fakta, keamanan, dan janji metadata.
+6. **Sumber/hak:** audit setiap aset dan cuplikan sebelum produksi.
+7. **Produksi:** periksa pengulangan visual, audio, naskah, aset, dan pola seri.
+8. **Pra-upload:** simulasi reviewer pada video dan channel; siapkan judul,
    thumbnail, deskripsi, tag, audiens, AI, sponsor, dan kredit.
-8. **Arsip:** simpan naskah, storyboard, ledger sumber, izin, laporan audit,
+9. **Arsip:** simpan naskah, storyboard, ledger sumber, izin, laporan audit,
    versi master, dan keputusan pemilik proyek.
-9. **Pasca-upload:** catat klaim, pembatasan, banding, dan pelajaran untuk
+10. **Pasca-upload:** catat klaim, pembatasan, banding, dan pelajaran untuk
    video berikutnya. Jangan menghapus/reupload sembarangan saat sengketa
    tanpa memahami akibatnya pada bukti dan riwayat channel.
 
-Gunakan [template audit ContentGuard](../templates/contentguard-audit.md),
+Gunakan [template riset lanskap platform](../templates/external-landscape-scan.md),
+[template audit ContentGuard](../templates/contentguard-audit.md),
 [ledger sidik jari](../templates/content-fingerprint-ledger.md), dan
 [ledger sumber dan hak](../templates/source-rights-ledger.md).
 

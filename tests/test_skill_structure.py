@@ -36,6 +36,7 @@ REQUIRED_FILES = [
     "references/contentguard-universal.md",
     "references/clip-source-rights-and-value.md",
     "references/scale-perspective-continuity.md",
+    "references/external-landscape-scan.md",
     "references/audio-dialogue-subtitles.md",
     "references/failure-repair.md",
     "references/combat-cultivation.md",
@@ -57,6 +58,7 @@ REQUIRED_FILES = [
     "templates/contentguard-audit.md",
     "templates/permission-request.md",
     "templates/music-cue-sheet.md",
+    "templates/external-landscape-scan.md",
     "examples/README.md",
     "examples/pilot-project.json",
     "examples/sample-storyboard.md",
@@ -94,6 +96,7 @@ REQUIRED_PHRASES = {
         "nilai tambah",
         "bidang terkunci",
         "peta musik per adegan",
+        "riset lanskap platform",
     ],
     "references/qc-five-gates.md": [
         "Gerbang 1",
@@ -124,6 +127,13 @@ REQUIRED_PHRASES = {
         "pengungkapan AI realistis",
         "made for kids",
         "blocker",
+    ],
+    "references/external-landscape-scan.md": [
+        "sebelum konsep dikunci",
+        "10–20 hasil",
+        "kejenuhan",
+        "belum terverifikasi",
+        "tidak membuktikan",
     ],
     "references/clip-source-rights-and-value.md": [
         "bukan izin",
@@ -191,11 +201,11 @@ def main() -> int:
         fail("skill.yaml name does not match folder")
     if "include_in_prompt: true" not in skill_yaml:
         fail("skill.yaml must include the skill in prompt")
-    if not re.search(r"^version:\s*1\.2\.1\s*$", skill_yaml, re.M):
-        fail("skill.yaml version must be 1.2.1")
+    if not re.search(r"^version:\s*1\.3\.0\s*$", skill_yaml, re.M):
+        fail("skill.yaml version must be 1.3.0")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    if "## 1.2.1 - 2026-12-17" not in changelog:
-        fail("CHANGELOG.md missing 1.2.1 entry")
+    if "## 1.3.0 - 2026-12-17" not in changelog:
+        fail("CHANGELOG.md missing 1.3.0 entry")
 
     for relative, phrases in REQUIRED_PHRASES.items():
         text = (ROOT / relative).read_text(encoding="utf-8").lower()

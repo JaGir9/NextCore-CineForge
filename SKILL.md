@@ -46,6 +46,11 @@ sumber, dan keamanan monetisasi.
   keselamatan, kelayakan pengiklan, metadata, AI realistis, dan sponsor.
 - Baca [cuplikan, hak, dan nilai tambah](references/clip-source-rights-and-value.md)
   bila memakai materi pihak ketiga, musik/cover, dubbing, remix, atau reupload.
+- Baca [riset lanskap platform](references/external-landscape-scan.md) sebelum
+  konsep dikunci: cari ide/format serupa di platform target dan sosial media
+  relevan, analisis kejenuhan serta kemiripan, lalu rancang diferensiasi
+  substansial. Bila pencarian tidak tersedia, tandai WARN belum terverifikasi
+  dan jangan mengklaim sudah mengecek platform.
 - Baca [intake dan mode](references/intake-and-modes.md) untuk memilih mode
   film animasi, komik bergerak, drama vertikal, aksi/kultivasi, stickman,
   promo, atau animatic.
@@ -99,6 +104,11 @@ sumber, dan keamanan monetisasi.
    audiens, genre, durasi, rasio, gaya, bahasa, backend yang tersedia,
    anggaran generate, platform, tujuan monetisasi, dan sumber materi.
    Jalankan intake ContentGuard dan tulis nilai baru yang diterima penonton.
+   Bila target platform diketahui dan pencarian tersedia, lakukan riset
+   lanskap eksternal dengan [template riset platform](templates/external-landscape-scan.md)
+   sebelum konsep dikunci: kueri judul/hook, topik bahasa audiens dan Inggris,
+   mekanisme/format, serta variasi sinonim; analisis sekitar 10–20 hasil
+   paling relevan dan catat pola jenuh serta diferensiasinya.
 2. Inisialisasi proyek dengan
    `python3 ~/workspace/custom-skills/nextcore_cineforge/scripts/init_project.py <folder-proyek> --title "<judul>"`
    bila proyek belum memiliki struktur dan `project.json`.
@@ -106,7 +116,8 @@ sumber, dan keamanan monetisasi.
    keadaan masuk, perubahan, keadaan keluar, dan transisi berikutnya.
    Catat sidik jari konten di
    [ledger sidik jari](templates/content-fingerprint-ledger.md), bandingkan
-   dengan video sebelumnya, dan luluskan lima tes nilai tambah. Audit semua
+   dengan video channel sendiri dan sampel eksternal paling mirip, lalu
+   luluskan lima tes nilai tambah. Audit semua
    cuplikan/aset pihak ketiga di
    [ledger sumber dan hak](templates/source-rights-ledger.md) sebelum produksi.
 4. Buat [character bible](templates/character-bible.md) dan
@@ -143,7 +154,8 @@ sumber, dan keamanan monetisasi.
     sebelum produksi, disesuaikan per adegan, lalu dipotong, di-ducking, dan
     disamakan volumenya saat penggabungan. Selesaikan subtitle, loudness,
     dan color finishing.
-16. Decode dan tonton master penuh. Jalankan audit pra-upload
+16. Decode dan tonton master penuh. Ulangi cek lanskap singkat bila tren
+    bergerak cepat, produksi lama, atau judul/thumbnail berubah. Jalankan audit pra-upload
     [ContentGuard](templates/contentguard-audit.md) pada video dan channel,
     termasuk audiens, hak, metadata, pengungkapan AI realistis, dan sponsor.
     Gunakan [delivery checklist](templates/delivery-checklist.md) sebelum

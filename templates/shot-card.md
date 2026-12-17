@@ -74,6 +74,8 @@
 |---|---|---|---|
 | Wajah berubah |  |  |  |
 | Tangan/properti rusak |  |  |  |
+| Benda muncul/hilang/berpindah sendiri |  |  |  |
+| Melayang/menembus benda/kontak fisik salah |  |  |  |
 | Gerakan terlalu kompleks |  |  |  |
 
 ## QC

@@ -71,6 +71,11 @@ Restrictions:
 ```text
 Jangan ubah wajah, rambut, pakaian, jumlah karakter, properti, arah cahaya, atau latar.
 Jangan tambahkan teks, watermark, karakter, anggota tubuh, atau benda yang tidak direncanakan.
+Setiap benda penting tetap terlihat di posisi dan ukuran yang direncanakan;
+tidak ada benda muncul, hilang, berpindah, berubah warna/isi, atau morphing
+tanpa sebab yang terlihat. Kaki/tangan menapak dan menyentuh benda dengan
+benar; tidak melayang, meluncur, tenggelam, atau menembus benda. Wadah tetap
+ada setelah dibuka dan tidak berubah menjadi isinya.
 ```
 
 ### Preview sebelum generate

@@ -30,9 +30,9 @@ Ledger ini adalah sumber kebenaran keadaan karakter, lokasi, properti, cahaya, d
 
 ## Ledger properti
 
-| Scene/shot | Properti | Pemilik/pemegang | Posisi | Keadaan | Perubahan |
-|---|---|---|---|---|---|
-| SC-001/SH-001 | PRP-001 |  |  | utuh/rusak/hilang |  |
+| Scene/shot | Properti | Pemilik/pemegang | Posisi awal | Keadaan/isi awal | Perubahan + sebab terlihat | Posisi akhir | Keadaan/isi akhir |
+|---|---|---|---|---|---|---|---|
+| SC-001/SH-001 | PRP-001 |  |  |  |  |  |  |
 
 ## Ledger audio
 
@@ -45,6 +45,9 @@ Ledger ini adalah sumber kebenaran keadaan karakter, lokasi, properti, cahaya, d
 - [ ] Semua karakter yang diblok posisinya muncul atau ketidakhadirannya dijelaskan
 - [ ] Pakaian berubah hanya karena aksi/waktu
 - [ ] Properti tidak berpindah tangan tanpa aksi
+- [ ] Properti penting tidak muncul, hilang, berpindah, atau berubah ukuran/warna/isi tanpa sebab terlihat
+- [ ] Wadah tetap ada setelah dibuka dan tidak morphing menjadi isinya
+- [ ] Kaki/tangan menapak dan menopang aksi; tidak melayang atau menembus benda
 - [ ] Luka dan kelelahan berlanjut
 - [ ] Arah cahaya dan waktu konsisten
 - [ ] Eyeline dan arah layar masuk akal

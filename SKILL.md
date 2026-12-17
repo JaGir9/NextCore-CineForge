@@ -22,6 +22,12 @@ dapat diaudit.
   musik, suara, font, gambar, dan footage.
 - Jangan menaruh password, API key, token sesi, atau data akun privat dalam
   prompt, project JSON, laporan, nama file, atau repository.
+- Kealamian visual adalah blocker. Gambar/video tidak boleh ambigu atau
+  aneh: benda tidak muncul, hilang, berpindah, berubah ukuran, atau morphing
+  tanpa sebab terlihat; tubuh tidak melayang/menembus benda; gerakan dan
+  sambungan harus mempunyai sebab-akibat yang jelas. Baca
+  [kealamian dan anti-ambiguitas](references/naturalness-anti-ambiguity.md)
+  sebelum merancang, membuat, atau memeriksa gambar/keyframe/video.
 
 ## Routing modul
 
@@ -50,6 +56,9 @@ dapat diaudit.
   normalisasi mezzanine, transisi, hard cut, crossfade, J/L cut, dan EDL.
 - Baca [QC lima gerbang](references/qc-five-gates.md) untuk pemeriksaan
   pra-generate, keyframe, klip, sambungan, hasil akhir, skor, dan blocker.
+- Baca [kealamian dan anti-ambiguitas](references/naturalness-anti-ambiguity.md)
+  untuk permanensi benda, kontak fisik, sebab-akibat gerakan, set terkunci,
+  contact sheet rapat, klasifikasi keanehan, dan tangga perbaikannya.
 - Baca [audio, dialog, dan subtitle](references/audio-dialogue-subtitles.md)
   untuk stem, voice-over, ambience, musik, ducking, loudness, dan subtitle.
 - Baca [kegagalan dan perbaikan](references/failure-repair.md) untuk kode
@@ -91,8 +100,10 @@ dapat diaudit.
 10. Generate segment, catat setiap take di
     [take log](templates/take-log.md), dan jangan menimpa take lama.
 11. QC setiap klip dengan frame awal, 10%, 25%, 50%, 75%, 90%, frame akhir,
-    titik aksi, dan boundary sambungan. Gunakan contact sheet dan laporan
-    per scene.
+    titik aksi, dan boundary sambungan. Untuk video pendek, edukasi anak,
+    drama, dan scene berproperti penting, tambahkan contact sheet rapat
+    minimal 2 frame per detik dan periksa permanensi setiap benda penting
+    antarframe. Gunakan laporan per scene.
 12. Normalisasi take terpilih ke mezzanine yang sama: resolusi, CFR,
     timebase, pixel format, color space, timestamp, dan audio 48 kHz.
 13. Susun [edit decision list](templates/edit-decision-list.json), pilih
@@ -141,8 +152,9 @@ dapat diaudit.
 - Skor 85–100 lulus, 70–84 diperbaiki lewat edit bila memungkinkan, dan di
   bawah 70 digenerate ulang.
 - Blocker mengalahkan skor: wajah berganti, karakter tambahan, jari tambahan
-  yang jelas, properti penting hilang/berubah, dialog salah, teks/watermark
-  mengganggu, atau sambungan rusak.
+  yang jelas, properti penting muncul/hilang/berpindah/berubah tanpa sebab,
+  tubuh melayang atau menembus benda, gerakan tanpa sebab-akibat, dialog
+  salah, teks/watermark mengganggu, atau sambungan rusak.
 - Tonton klip pada kecepatan normal, lambat untuk wajah/tangan, tanpa suara
   untuk visual, dan audio saja untuk dialog/musik.
 - Metrik otomatis seperti black/freeze/silence/loudness adalah peringatan,
@@ -185,3 +197,17 @@ alat, connector, browser, atau akun yang diizinkan secara terpisah.
 - Bila backend video tidak tersedia, tawarkan animatic, komik bergerak,
   render kode, atau prompt pack backend lain. Jangan menyatakan film selesai
   hanya karena storyboard atau prompt selesai.
+
+## Available connectors
+
+- [GitHub](/opt/hatch/connectors/github/CONNECTOR.md) untuk memeriksa repo skill atau backend, lisensi, dan commit sebelum metode eksternal dipakai atau skill diterbitkan.
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Alternatives for better results
+
+- Bandingkan dua backend pada shot card pilot yang sama sebelum berkomitmen ke satu layanan. Nilai identitas karakter, sambungan, dan biaya per take yang lolos QC, bukan harga per generate.
+
+- Kunci timing lewat animatic bersuara sebelum generate berbayar. Durasi shot, jeda dialog, dan titik sambungan yang sudah pasti membuat batch generate tidak membuang kredit untuk masalah ritme.

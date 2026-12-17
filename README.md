@@ -31,8 +31,13 @@ frame pertama sampai frame terakhir.
 7. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
    sambungan/urutan scene, dan hasil akhir.
 8. **Blocker mengalahkan skor.** Wajah berganti, jari tambahan yang jelas,
-   properti penting hilang, dialog salah, atau sambungan rusak wajib
-   diperbaiki berapa pun skor totalnya.
+   properti penting muncul/hilang/berpindah sendiri, tubuh melayang atau
+   menembus benda, dialog salah, atau sambungan rusak wajib diperbaiki
+   berapa pun skor totalnya. Modul
+   [kealamian dan anti-ambiguitas](references/naturalness-anti-ambiguity.md)
+   mewajibkan permanensi benda, kontak fisik benar, sebab-akibat gerakan,
+   set terkunci untuk scene berisiko, dan contact sheet rapat minimal
+   2 frame per detik untuk video pendek/properti penting.
 9. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
    sebelum batch berbayar.
 10. **Backend tidak mengikat proyek.** Storyboard yang sama dapat

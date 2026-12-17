@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.1.0 - 2026-12-17
+
+- Added mandatory naturalness and anti-ambiguity module learned from the
+  hamster Short revision: object permanence, locked sets, physical contact,
+  cause-and-effect movement, container/content rules, and wheel/vehicle
+  synchronization.
+- Dense QC contact sheets (minimum 2 fps) are now required for short videos,
+  vertical drama, children's education, and prop-heavy scenes, with 4 fps
+  sampling for fast or physically complex action.
+- QC blockers now explicitly cover objects appearing, disappearing, moving,
+  resizing, recoloring, or morphing without a visible cause, plus floating,
+  sliding, sinking, and interpenetration.
+- Continuity ledger, shot card, prompt pack, and QC report templates now
+  carry object start/end states and a dedicated naturalness audit table.
+
 ## 1.0.0 - 2026-12-16
 
 - Initial professional release of NextCore CineForge.

@@ -32,6 +32,7 @@ REQUIRED_FILES = [
     "references/generation-and-takes.md",
     "references/stitching-editing.md",
     "references/qc-five-gates.md",
+    "references/naturalness-anti-ambiguity.md",
     "references/audio-dialogue-subtitles.md",
     "references/failure-repair.md",
     "references/combat-cultivation.md",
@@ -84,6 +85,14 @@ REQUIRED_PHRASES = {
         "Gerbang 3",
         "Gerbang 4",
         "Gerbang 5",
+        "blocker",
+        "2 frame per",
+    ],
+    "references/naturalness-anti-ambiguity.md": [
+        "permanensi benda",
+        "set terkunci",
+        "contact sheet rapat",
+        "morphing",
         "blocker",
     ],
     "references/stitching-editing.md": [

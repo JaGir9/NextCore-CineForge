@@ -33,6 +33,23 @@
 |---|---|---|---|---|
 | SC-001/SH-001 |  |  |  |  |
 
+## Audit kealamian dan anti-ambiguitas
+
+Contact sheet rapat minimal 2 frame/detik: ya/tidak — file:
+
+| Pemeriksaan | Hasil | Timestamp/frame bukti | Catatan |
+|---|---|---|---|
+| Benda penting tidak muncul/hilang/berpindah sendiri | PASS/WARN/FAIL |  |  |
+| Posisi, ukuran, warna, dan isi benda konsisten | PASS/WARN/FAIL |  |  |
+| Wadah tetap ada setelah dibuka; tidak morphing jadi isi | PASS/WARN/FAIL |  |  |
+| Anatomi dan jumlah anggota tubuh benar | PASS/WARN/FAIL |  |  |
+| Kaki/tangan menapak, menyentuh, dan menopang aksi | PASS/WARN/FAIL |  |  |
+| Tidak melayang, meluncur, tenggelam, atau menembus benda | PASS/WARN/FAIL |  |  |
+| Perpindahan tokoh dan benda mempunyai sebab terlihat | PASS/WARN/FAIL |  |  |
+| Roda/kendaraan/mesin selaras dengan penggeraknya | PASS/WARN/FAIL |  |  |
+| Latar, pintu/jendela, dan ornamen tidak berubah sendiri | PASS/WARN/FAIL |  |  |
+| Sambungan tidak membuat posisi tokoh/benda ambigu | PASS/WARN/FAIL |  |  |
+
 ## Temuan
 
 | Kode | Scene/shot/take | Timestamp | Tingkat | Bukti frame | Masalah | Rute perbaikan | Status |

@@ -10,6 +10,9 @@ QC NextCore-CineForge dilakukan pada lima gerbang. Klip tidak boleh melompat ger
 - Setiap keputusan harus dapat ditelusuri ke shot, take, frame, dan timestamp.
 - Perbaikan generate ulang mengubah satu variabel utama setiap percobaan.
 - Maksimal tiga percobaan untuk shot yang sama sebelum desain shot diubah.
+- Kealamian adalah blocker. Pemeriksaan detail permanensi benda, kontak
+  fisik, sebab-akibat gerakan, dan anti-ambiguitas mengikuti
+  `naturalness-anti-ambiguity.md`.
 
 ## Gerbang 1 — Pra-generate
 
@@ -28,6 +31,10 @@ Periksa rencana sebelum memakai kredit/waktu generate.
 - Prompt tidak meminta terlalu banyak karakter, aksi, dan perubahan kamera sekaligus.
 - Backend mendukung durasi, rasio, referensi, first/last frame, dan audio yang direncanakan.
 - Estimasi jumlah generate dan biaya sudah ditampilkan bila backend berbayar.
+- Semua properti penting mempunyai posisi awal, perubahan, dan posisi akhir;
+  tidak ada benda yang direncanakan muncul/hilang tanpa sebab terlihat.
+- Scene berproperti penting memakai set terkunci atau jembatan ruang yang
+  jelas bila angle berubah.
 
 ### Keputusan
 
@@ -75,6 +82,13 @@ Ambil frame pada:
 
 Susun menjadi **contact sheet** per scene dengan label shot, take, dan timestamp. Contact sheet memudahkan perbandingan identitas dan warna, tetapi tidak menggantikan menonton gerakan.
 
+Untuk video pendek, drama, edukasi anak, dan scene dengan properti penting,
+sampling standar tidak cukup: buat **contact sheet rapat minimal 2 frame per
+detik**. Naikkan menjadi 4 frame per detik pada gerakan cepat atau kontak
+fisik rumit. Periksa juga frame sebelum, saat, dan sesudah mengambil,
+membuka, memakan, masuk/keluar roda atau kendaraan, duduk/berdiri, dan
+berpindah tempat.
+
 ### Aspek penilaian
 
 - identitas wajah, rambut, tubuh, dan ciri khas;
@@ -86,7 +100,12 @@ Susun menjadi **contact sheet** per scene dengan label shot, take, dan timestamp
 - aksi terjadi sekali, terbaca, dan selesai pada exit state;
 - kamera bergerak sesuai rencana dan tidak menimbulkan distorsi;
 - dialog, lip-sync, ambience, dan SFX masuk akal;
-- tidak ada teks acak, watermark, morphing, atau benda hilang/muncul.
+- tidak ada teks acak, watermark, morphing, atau benda hilang/muncul;
+- setiap benda penting tetap ada di posisi/ukuran/warna yang masuk akal,
+  atau perubahannya disebabkan aksi yang terlihat;
+- kaki/tangan menapak dan menopang aksi tanpa melayang atau menembus benda;
+- wadah tetap ada setelah isinya keluar dan tidak morphing menjadi isinya;
+- roda, kendaraan, dan mesin bergerak selaras dengan penggeraknya.
 
 ## Gerbang 4 — Sequence dan sambungan
 
@@ -163,7 +182,11 @@ Contoh blocker:
 - wajah berubah menjadi karakter/orang lain;
 - ciri khas utama hilang atau berpindah karakter;
 - jari/tangan cacat terlihat jelas;
-- properti penting hilang, berubah fungsi, atau berpindah tangan tanpa aksi;
+- properti penting muncul, hilang, berpindah, berubah ukuran/warna/fungsi,
+  atau berpindah tangan tanpa aksi yang terlihat;
+- tubuh melayang, meluncur tanpa langkah, tenggelam, atau menembus benda;
+- gerakan roda/kendaraan/mesin tidak selaras dengan penggeraknya;
+- wadah morphing menjadi isinya atau isi muncul tanpa wadah dibuka;
 - karakter tambahan muncul atau karakter wajib hilang;
 - pakaian berubah tanpa alasan cerita;
 - dialog salah, terpotong, atau tidak dapat dipahami;

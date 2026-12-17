@@ -2,7 +2,7 @@
 
 **AI Film Production, Continuity, ContentGuard & QC Engine**
 
-Versi **1.4.0**
+Versi **1.5.0**
 
 NextCore CineForge adalah skill produksi film AI berbahasa Indonesia untuk
 film animasi, komik bergerak, drama vertikal, video stickman/faceless, dan
@@ -32,11 +32,16 @@ frame pertama sampai frame terakhir.
    rata-rata proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5
    detik, batch dan babak 1–3 menit dihitung presisi, serta cadangan
    generate ulang 25%.
+7. **Audio-First Natural Sync.** Voice Bible narator dan setiap karakter
+   dikunci, voice-over dibuat per karakter/per baris sebelum video, timing
+   dialog menjadi patokan storyboard dan segment, lalu klip diberi handle
+   dan dipotong mengikuti suara agar intonasi, ekspresi, gerakan bibir,
+   musik, dan subtitle selaras natural.
 6. **Handle editing.** Klip direncanakan memiliki cadangan 0,5–1 detik di
    awal dan akhir bila backend mendukung.
-7. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
+8. **QC lima gerbang.** Sebelum generate, keyframe, tiap klip,
    sambungan/urutan scene, dan hasil akhir.
-8. **Blocker mengalahkan skor.** Wajah berganti, jari tambahan yang jelas,
+9. **Blocker mengalahkan skor.** Wajah berganti, jari tambahan yang jelas,
    properti penting muncul/hilang/berpindah sendiri, tubuh melayang atau
    menembus benda, dialog salah, atau sambungan rusak wajib diperbaiki
    berapa pun skor totalnya. Modul
@@ -44,9 +49,9 @@ frame pertama sampai frame terakhir.
    mewajibkan permanensi benda, kontak fisik benar, sebab-akibat gerakan,
    set terkunci untuk scene berisiko, dan contact sheet rapat minimal
    2 frame per detik untuk video pendek/properti penting.
-9. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
+10. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
    sebelum batch berbayar.
-10. **ContentGuard Universal.** Semua audiens dan genre diperiksa terhadap
+11. **ContentGuard Universal.** Semua audiens dan genre diperiksa terhadap
     konten berulang/repetitive, templat/template, generik/generic, repetitif,
     duplikat/hampir duplikat, reused content, produksi massal, dan konten
     tanpa nilai tambah/tanpa nilai; hak cuplikan/aset, keselamatan audiens, kelayakan
@@ -55,13 +60,13 @@ frame pertama sampai frame terakhir.
     di platform target dan sosial media relevan untuk menganalisis kejenuhan
     dan merancang diferensiasi substansial. Perubahan kosmetik tidak dihitung sebagai
     transformasi.
-11. **Skala perspektif terkunci.** Ukuran tubuh asli tokoh tetap; ukuran
+12. **Skala perspektif terkunci.** Ukuran tubuh asli tokoh tetap; ukuran
     terlihat hanya berubah bertahap karena jarak kamera atau framing.
     Edukasi anak/mainan memakai mode bidang terkunci sebagai default.
-12. **Musik per adegan.** Musik dirancang sebelum produksi, disesuaikan per
+13. **Musik per adegan.** Musik dirancang sebelum produksi, disesuaikan per
     adegan, lalu dipotong, di-ducking, dan disamakan volumenya saat
     penggabungan agar narasi/dialog tetap jelas.
-13. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
+14. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
     dikompilasi untuk Muse Video, Seedance, Kling, Veo, generator generik,
     animatic, atau render kode.
 
@@ -72,9 +77,10 @@ Brief + intake ContentGuard
   -> riset lanskap platform target/sosial media dan analisis kejenuhan
   -> konsep, nilai tambah, sidik jari anti-templat, audit sumber/hak
   -> naskah
-  -> character bible + art/continuity bible
-  -> storyboard + rencana durasi presisi + keyframe bersama
-  -> pilot scene tersulit
+  -> character bible + art/continuity bible + Voice Bible
+  -> voice-over per karakter/per baris + ledger timing dialog
+  -> storyboard mengikuti suara + rencana durasi presisi + keyframe bersama
+  -> pilot dialog/scene tersulit
   -> prompt pack per backend
   -> generate segment dan manajemen take
   -> QC tiap klip
@@ -144,6 +150,7 @@ python3 scripts/score_qc.py ./qc/scene-01-score.json
 python3 scripts/audit_content_similarity.py ./contentguard/fingerprints.json --markdown-output ./contentguard/similarity.md
 python3 scripts/plan_duration.py ./rencana-durasi.json --markdown-output ./rencana-durasi-hasil.md
 python3 scripts/plan_duration.py --target-minutes 30 --mode quality
+python3 scripts/plan_voice_timing.py ./examples/sample-voice-timing.json --markdown-output ./voice-timing.md
 ```
 
 Gunakan `--help` pada setiap script untuk opsi lengkap.
@@ -190,3 +197,14 @@ Kode dan dokumentasi orisinal NextCore CineForge dirilis dengan lisensi MIT.
 Riset desain dan atribusi proyek yang menginspirasi sintesis ini dicatat di
 [NOTICE.md](NOTICE.md) dan
 [references/sources-and-licenses.md](references/sources-and-licenses.md).
+
+## Audio-First Natural Sync
+
+Untuk narator, dialog karakter, nyanyian, dan lip-sync, urutan defaultnya
+adalah Voice Bible -> voice-over per karakter/per baris -> timing dialog ->
+storyboard dan segment mengikuti suara -> generate -> potong handle ->
+musik/SFX/subtitle -> QC natural dan lip-sync. Video tidak dibuat dulu lalu
+dipaksa menerima voice-over. Detailnya ada di
+[Audio-First Natural Sync](references/audio-first-natural-sync.md), dengan
+[template Voice Bible](templates/voice-bible.md) dan
+[ledger timing dialog](templates/dialogue-timing-ledger.md).

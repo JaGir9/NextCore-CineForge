@@ -58,3 +58,9 @@
 - [ ] Scene tersulit dipilih untuk pilot
 - [ ] Total durasi sesuai target
 - [ ] Rencana durasi, batch, babak, dan cadangan generate ulang lulus pemeriksaan
+
+## Timing voice-over
+
+| Shot | Baris dialog | Pembicara | Voice ID | Mulai | Selesai | Emosi | Ekspresi | Bibir terlihat | Reaksi lawan bicara | Handle | Cut |
+|---|---|---|---|---:|---:|---|---|---|---|---|---|
+|  |  |  |  |  |  |  |  | ya/tidak |  | 0,5–1 dtk | hard/J/L/voice bridge/insert |

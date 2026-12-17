@@ -152,3 +152,12 @@ Untuk setiap sambungan, simpan dan periksa:
 - durasi segment dalam frame.
 
 Hasil akhir harus ditonton penuh tanpa berhenti, lalu sambungan yang bermasalah diperiksa lambat. Laporan QC mencatat timestamp, shot, masalah, tingkat keparahan, dan keputusan: terima, trim, ganti take, repair, atau generate ulang.
+
+## Memotong mengikuti timeline suara
+
+Pada Audio-First Natural Sync, timeline dialog adalah patokan editing.
+Handle 0,5–1 detik dipotong pada jeda, napas, kedipan, gerakan, perubahan
+ekspresi, SFX, atau beat musik. Jangan memotong di tengah kata. Klip terlalu
+panjang dibuang handle/bagian diamnya; klip terlalu pendek ditambah reaksi,
+insert, shot lebar, atau jeda visual termotivasi. J-cut, L-cut, dan voice
+bridge dipakai agar suara dan gambar terasa menyambung natural.

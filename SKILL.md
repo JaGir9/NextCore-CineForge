@@ -88,9 +88,13 @@ sumber, dan keamanan monetisasi.
   untuk aturan skala: ukuran tubuh asli tetap, ukuran terlihat mengikuti
   jarak kamera, mode bidang terkunci, perspektif bergerak, scale bible, dan
   blocker tokoh tiba-tiba membesar/mengecil.
+- Baca [Audio-First Natural Sync](references/audio-first-natural-sync.md)
+  sebagai default narator/dialog/lip-sync: Voice Bible tiap karakter,
+  voice-over dibuat sebelum video, timing dialog menjadi patokan storyboard
+  dan segment, handle dipotong mengikuti suara, serta QC intonasi dan bibir.
 - Baca [audio, dialog, dan subtitle](references/audio-dialogue-subtitles.md)
-  untuk stem, voice-over, ambience, peta musik per adegan, volume musik,
-  ducking, loudness, dan subtitle.
+  untuk stem, ambience, peta musik per adegan, volume musik, ducking,
+  loudness, dan subtitle.
 - Baca [kegagalan dan perbaikan](references/failure-repair.md) untuk kode
   kegagalan, tangga perbaikan, dan kapan shot harus dirancang ulang.
 - Baca [aksi dan kultivasi](references/combat-cultivation.md) untuk
@@ -125,14 +129,20 @@ sumber, dan keamanan monetisasi.
    luluskan lima tes nilai tambah. Audit semua
    cuplikan/aset pihak ketiga di
    [ledger sumber dan hak](templates/source-rights-ledger.md) sebelum produksi.
-4. Buat [character bible](templates/character-bible.md) dan
-   [continuity ledger](templates/continuity-ledger.md), termasuk scale bible:
+4. Buat [character bible](templates/character-bible.md),
+   [Voice Bible](templates/voice-bible.md) untuk narator dan setiap karakter,
+   dan [continuity ledger](templates/continuity-ledger.md), termasuk scale bible:
    ukuran tubuh asli, bidang jarak, acuan skala, posisi kaki, jalur gerak,
    dan mode bidang terkunci/perspektif bergerak. Setujui anchor karakter
    sebelum storyboard final.
-5. Buat [storyboard](templates/storyboard.md),
+5. Untuk narator/dialog/lip-sync, buat voice-over per karakter dan per baris
+   lebih dulu, ukur timingnya di
+   [ledger timing dialog](templates/dialogue-timing-ledger.md), dan jalankan
+   `scripts/plan_voice_timing.py` bila datanya JSON. Buat
+   [storyboard](templates/storyboard.md),
    [shot card](templates/shot-card.md), dan
-   [rencana durasi](templates/duration-plan.md). Gunakan Mode Kualitas
+   [rencana durasi](templates/duration-plan.md) mengikuti timeline suara.
+   Gunakan Mode Kualitas
    Maksimal Terarah sebagai default: segment menyesuaikan adegan, rata-rata
    proyek 10–12 detik, segment biasa maksimal 15 detik, cut 2–5 detik, satu
    aksi utama dan satu gerakan kamera utama per shot. Jalankan
@@ -142,8 +152,9 @@ sumber, dan keamanan monetisasi.
    scene N dan frame awal scene N+1 berasal dari file yang sama.
 7. Jalankan Gerbang A dan B sebelum memakai kredit video. Perbaiki naskah,
    aset, storyboard, dan keyframe yang gagal lebih dulu.
-8. Uji scene tersulit sebagai pilot: misalnya close-up dialog, dua karakter,
-   tangan memegang properti, gerakan cepat, dan sambungan ke scene berikut.
+8. Uji scene/dialog tersulit sebagai pilot: misalnya close-up dialog, dua
+   karakter bergantian berbicara, emosi berubah, tangan memegang properti,
+   gerakan cepat, dan sambungan ke scene berikut.
 9. Kompilasi [prompt pack](templates/prompt-pack.md) untuk backend terpilih.
    Tampilkan jumlah generate dan estimasi biaya sebelum batch berbayar.
 10. Generate segment per batch rencana durasi, QC batch itu sebelum lanjut,
@@ -156,8 +167,9 @@ sumber, dan keamanan monetisasi.
     antarframe. Gunakan laporan per scene.
 12. Normalisasi take terpilih ke mezzanine yang sama: resolusi, CFR,
     timebase, pixel format, color space, timestamp, dan audio 48 kHz.
-13. Susun [edit decision list](templates/edit-decision-list.json), pilih
-    transisi berdasarkan hubungan scene, lalu rakit assembly awal.
+13. Susun [edit decision list](templates/edit-decision-list.json), potong
+    handle mengikuti timeline suara pada jeda/gerakan/ekspresi (bukan tengah
+    kata), pilih transisi berdasarkan hubungan scene, lalu rakit assembly awal.
 14. QC sambungan dan urutan scene. Periksa identitas, pakaian, properti,
     cahaya, arah gerak, eyeline, ritme, dialog, ambience, dan frame duplikat.
 15. Selesaikan audio stems berdasarkan
@@ -212,7 +224,9 @@ sumber, dan keamanan monetisasi.
   yang jelas, properti penting muncul/hilang/berpindah/berubah tanpa sebab,
   tokoh tiba-tiba membesar/mengecil tanpa jalur perspektif yang terlihat,
   tubuh melayang atau menembus benda, gerakan tanpa sebab-akibat, dialog
-  salah, teks/watermark mengganggu, sambungan rusak, cuplikan utama tanpa
+  salah/terpotong, suara karakter tertukar, intonasi datar pada emosi penting,
+  bibir tidak mengikuti kalimat, karakter diam ikut menggerakkan mulut,
+  teks/watermark mengganggu, sambungan rusak, cuplikan utama tanpa
   dasar hak, kompilasi tanpa nilai tambah, video hampir identik dengan
   sebelumnya, atau metadata/sponsor/AI realistis yang menyesatkan.
 - Tonton klip pada kecepatan normal, lambat untuk wajah/tangan, tanpa suara
@@ -235,6 +249,8 @@ sumber, dan keamanan monetisasi.
 - `scripts/normalize_clip.py` membuat mezzanine seragam.
 - `scripts/assemble_timeline.py` merakit EDL hard cut dan crossfade.
 - `scripts/score_qc.py` menghitung skor berbobot dan blocker override.
+- `scripts/plan_voice_timing.py` menghitung timeline dialog, jeda, handle,
+  segment, konsistensi Voice ID, dan risiko lip-sync.
 - `scripts/audit_content_similarity.py` membandingkan sidik jari judul,
   hook, masalah, mekanisme, beat, dialog/naskah, visual, audio, dan hasil;
   menandai variasi kosmetik serta file duplikat persis melalui hash.
@@ -276,3 +292,16 @@ alat, connector, browser, atau akun yang diizinkan secara terpisah.
 - Bandingkan dua backend pada shot card pilot yang sama sebelum berkomitmen ke satu layanan. Nilai identitas karakter, sambungan, dan biaya per take yang lolos QC, bukan harga per generate.
 
 - Kunci timing lewat animatic bersuara sebelum generate berbayar. Durasi shot, jeda dialog, dan titik sambungan yang sudah pasti membuat batch generate tidak membuang kredit untuk masalah ritme.
+
+## Audio-First Natural Sync
+
+Untuk narator, dialog karakter, nyanyian, dan lip-sync, suara adalah
+patokan produksi. Kunci Voice Bible narator dan setiap karakter, buat
+voice-over per karakter/per baris dengan emosi dan intonasi natural, ukur
+timing serta jeda, lalu rancang storyboard, segment, shot, ekspresi, dan
+gerakan bibir mengikuti suara. Beri handle 0,5–1 detik bila memungkinkan,
+potong pada jeda/gerakan/ekspresi, gunakan J-cut/L-cut/voice bridge dan
+reaksi pendengar bila perlu, lalu QC suara, bibir, ekspresi, musik, dan
+subtitle. Jangan membuat video dialog dulu lalu memaksa voice-over masuk.
+Pengecualian visual-first hanya untuk pemandangan/dokumenter/montase tanpa
+karakter berbicara dan harus dicatat dalam brief.

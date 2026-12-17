@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.5.0 - 2026-12-17
+
+- Added Audio-First Natural Sync as the recommended default for narrator,
+  character dialogue, singing, and lip-sync: lock a Voice Bible for the
+  narrator and every character, create voice-over per character/per line
+  before video, measure dialogue timing, and design storyboard, segments,
+  shots, expressions, and mouth movement from the selected audio.
+- Added natural intonation direction, per-line emotion/intensity labels,
+  pronunciation locks, voice-consistency rules, voice-cloning permission
+  boundaries, dialogue handles, J/L cuts, voice bridges, reaction/insert
+  repair routes, hardest-dialogue pilot, and lip-sync blockers.
+- Added `references/audio-first-natural-sync.md`, Voice Bible and dialogue
+  timing ledger templates, a worked voice-timing example, and
+  `scripts/plan_voice_timing.py` for timeline, pause, handle, segment, and
+  voice-consistency checks with tests.
+- Integrated audio-first production into the main workflow, intake,
+  pipeline, storyboard, prompt compiler, stitching, audio, QC, brief, shot
+  card, prompt pack, and QC report guidance.
+
 ## 1.4.0 - 2026-12-17
 
 - Added Mode Kualitas Maksimal Terarah as the recommended quality default:

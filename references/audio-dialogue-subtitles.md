@@ -196,3 +196,12 @@ Periksa:
 - stem dan master memiliki durasi yang sama dengan picture lock.
 
 Masalah audio dicatat dengan kode failure dan timestamp dalam laporan QC.
+
+## Audio-First Natural Sync
+
+Untuk narator, dialog karakter, nyanyian, dan lip-sync, ikuti
+[Audio-First Natural Sync](audio-first-natural-sync.md): Voice Bible tiap
+karakter dikunci, voice-over dibuat per karakter/per baris sebelum video,
+timing dialog menjadi patokan storyboard dan segment, handle dipotong
+mengikuti suara, dan QC memeriksa intonasi, ekspresi, serta gerakan bibir.
+Jangan mengandalkan audio bawaan generate sebagai dialog utama.

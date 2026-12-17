@@ -98,3 +98,15 @@ Untuk pengguna yang akan generate sendiri di layanan eksternal. Keluarannya beru
 ## Output
 
 Keluarannya adalah `brief.md` atau bagian brief dalam dokumen proyek yang memuat tujuan, format, gaya, aset, backend, biaya, risiko, mode, asumsi, dan keputusan yang sudah disetujui. Brief menjadi acuan; perubahan besar setelah keyframe dibuat harus dicatat sebagai revisi dan dampaknya terhadap aset serta scene terkait harus dinilai ulang.
+
+## Audio-First Natural Sync
+
+Bila proyek mempunyai narator, dialog karakter, nyanyian, atau bibir yang
+terlihat saat berbicara, intake wajib mencatat daftar pembicara, bahasa,
+aksen, kebutuhan suara berbeda, backend TTS/rekaman, izin suara, dan risiko
+lip-sync. Mode defaultnya adalah Audio-First Natural Sync: Voice Bible
+dikunci, voice-over dibuat per karakter/per baris sebelum video, timing
+dialog menjadi patokan storyboard dan segment, lalu handle dipotong
+mengikuti suara. Visual-first hanya untuk pemandangan, dokumenter, atau
+montase tanpa karakter berbicara; alasan pengecualian dicatat dalam brief.
+Detailnya ada di [Audio-First Natural Sync](audio-first-natural-sync.md).

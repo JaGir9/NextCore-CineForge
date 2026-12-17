@@ -38,6 +38,7 @@ REQUIRED_FILES = [
     "references/scale-perspective-continuity.md",
     "references/external-landscape-scan.md",
     "references/max-quality-duration-planning.md",
+    "references/audio-first-natural-sync.md",
     "references/audio-dialogue-subtitles.md",
     "references/failure-repair.md",
     "references/combat-cultivation.md",
@@ -61,9 +62,12 @@ REQUIRED_FILES = [
     "templates/music-cue-sheet.md",
     "templates/external-landscape-scan.md",
     "templates/duration-plan.md",
+    "templates/voice-bible.md",
+    "templates/dialogue-timing-ledger.md",
     "examples/README.md",
     "examples/pilot-project.json",
         "examples/sample-duration-plan.json",
+    "examples/sample-voice-timing.json",
     "examples/sample-storyboard.md",
     "examples/sample-qc-report.md",
     "examples/sample-contentguard-audit.md",
@@ -79,9 +83,11 @@ REQUIRED_FILES = [
     "scripts/score_qc.py",
     "scripts/audit_content_similarity.py",
     "scripts/plan_duration.py",
+    "scripts/plan_voice_timing.py",
     "tests/test_scripts.py",
     "tests/test_contentguard.py",
     "tests/test_duration_planner.py",
+    "tests/test_voice_timing.py",
 ]
 
 REQUIRED_PHRASES = {
@@ -92,7 +98,7 @@ REQUIRED_PHRASES = {
         "QC lima gerbang",
         "Blocker mengalahkan skor",
         "handle editing",
-        "scene tersulit",
+        "dialog tersulit",
         "Muse Video",
         "Seedance",
         "Kling",
@@ -105,6 +111,9 @@ REQUIRED_PHRASES = {
         "riset lanskap platform",
         "Mode Kualitas Maksimal Terarah",
         "10–12 detik",
+        "Audio-First Natural Sync",
+        "Voice Bible",
+        "voice-over per karakter",
     ],
     "references/qc-five-gates.md": [
         "Gerbang 1",
@@ -165,6 +174,15 @@ REQUIRED_PHRASES = {
         "scale bible",
         "blocker",
     ],
+    "references/audio-first-natural-sync.md": [
+        "Audio-First Natural Sync",
+        "Voice Bible",
+        "voice-over per karakter",
+        "timeline suara",
+        "gerakan bibir",
+        "handle",
+        "blocker",
+    ],
     "references/audio-dialogue-subtitles.md": [
         "peta musik per adegan",
         "16–20%",
@@ -216,11 +234,11 @@ def main() -> int:
         fail("skill.yaml name does not match folder")
     if "include_in_prompt: true" not in skill_yaml:
         fail("skill.yaml must include the skill in prompt")
-    if not re.search(r"^version:\s*1\.4\.0\s*$", skill_yaml, re.M):
-        fail("skill.yaml version must be 1.4.0")
+    if not re.search(r"^version:\s*1\.5\.0\s*$", skill_yaml, re.M):
+        fail("skill.yaml version must be 1.5.0")
     changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
-    if "## 1.4.0 - 2026-12-17" not in changelog:
-        fail("CHANGELOG.md missing 1.4.0 entry")
+    if "## 1.5.0 - 2026-12-17" not in changelog:
+        fail("CHANGELOG.md missing 1.5.0 entry")
 
     for relative, phrases in REQUIRED_PHRASES.items():
         text = (ROOT / relative).read_text(encoding="utf-8").lower()

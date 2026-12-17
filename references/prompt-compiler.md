@@ -112,3 +112,13 @@ Setiap segment disusun dari blok berikut:
 ## Output
 
 Keluarannya adalah prompt pack per segment: prompt final, parameter, daftar referensi, urutan unggah, estimasi biaya, risiko, dan checklist QC. Prompt pack harus cukup lengkap untuk dieksekusi ulang atau dipindahkan ke backend cadangan tanpa menebak keputusan kreatif.
+
+## Prompt dialog Audio-First Natural Sync
+
+Prompt segment dialog menyebut siapa yang berbicara, siapa yang diam, emosi,
+kapan mulut mulai/berhenti bergerak, ekspresi awal-selama-akhir, arah
+pandangan, gerakan tubuh pada kata penting, keadaan awal/akhir, dan apakah
+audio backend dipakai atau hanya referensi. Bila backend mendukung
+audio-driven lip-sync, masukkan dialog final dan referensi karakter. Bila
+tidak, jangan mengklaim lip-sync per suku kata sempurna; buktikan lewat
+pilot dan QC, lalu gunakan reaksi/insert/sudut alternatif bila perlu.

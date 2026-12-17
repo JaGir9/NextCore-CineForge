@@ -99,3 +99,18 @@
 - Blocker:
 - Keputusan:
 - Catatan boundary frame:
+
+## Audio-first dan lip-sync
+
+- Baris dialog:
+- Pembicara:
+- Voice ID:
+- Emosi/intensitas:
+- Waktu mulai/selesai:
+- Bibir terlihat: ya/tidak
+- Mulut mulai/berhenti bergerak:
+- Ekspresi awal/selama/akhir:
+- Karakter lain yang harus diam:
+- Reaksi lawan bicara:
+- Handle awal/akhir:
+- Titik potong yang direncanakan:

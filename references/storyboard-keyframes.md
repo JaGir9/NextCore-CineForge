@@ -119,3 +119,13 @@ Animatic dibuat dari keyframe, dialog sementara, ambience, dan musik sementara. 
 ## Output
 
 Keluarannya adalah shot list, kartu shot, daftar segment, keyframe berversi, rencana transisi, animatic, dan daftar risiko. Storyboard yang disetujui menjadi masukan langsung untuk prompt compiler.
+
+## Storyboard mengikuti voice-over
+
+Untuk dialog/lip-sync, storyboard dibuat setelah voice-over final/semi-final
+dan ledger timing tersedia. Setiap shot mencatat pembicara, Voice ID, baris
+dialog, waktu mulai/selesai, emosi, ekspresi, arah pandangan, gerakan bibir,
+reaksi lawan bicara, handle, dan jenis cut. Satu shot utama hanya satu
+pembicara. Dialog panjang dipecah menjadi reaksi, insert, over-shoulder,
+atau shot lebar. Potongan direncanakan pada jeda, napas, kedipan, gerakan,
+atau perubahan ekspresi, bukan di tengah kata.

@@ -259,3 +259,12 @@ Setiap scene memiliki laporan berisi:
 - hasil retest.
 
 Gunakan template `templates/qc-report.md` dan contoh `examples/sample-qc-report.md`.
+
+## QC Audio-First Natural Sync
+
+Periksa Voice Bible dan Voice ID setiap karakter, intonasi per baris,
+pengucapan, jeda napas, awal/akhir gerakan bibir, ekspresi terhadap emosi,
+karakter diam yang ikut menggerakkan mulut, potongan di tengah kata, volume
+antar-karakter, ducking musik, subtitle, dan sambungan scene. Suara tertukar,
+intonasi datar pada emosi penting, bibir tidak mengikuti kalimat, atau dialog
+terpotong adalah blocker walaupun skor total tinggi.

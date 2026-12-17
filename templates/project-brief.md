@@ -93,3 +93,15 @@
 ## Definisi selesai
 
 Proyek selesai bila master final lulus QC lima gerbang dan ContentGuard, tidak memiliki blocker terbuka, skala tokoh natural, musik/volume seimbang, subtitle dan audio sinkron, paket delivery lengkap, dan arsip proyek dapat dibuka kembali.
+
+## Audio-First Natural Sync
+
+- Mode suara: audio-first / visual-first pengecualian
+- Daftar narator/karakter berbicara:
+- Voice Bible versi:
+- Backend TTS/rekaman:
+- Bahasa dan aksen:
+- Izin/lisensi suara:
+- Risiko lip-sync:
+- Pilot dialog tersulit:
+- Alasan visual-first bila dipakai:

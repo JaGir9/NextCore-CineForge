@@ -108,3 +108,15 @@ acuan skala; tidak tiba-tiba membesar di akhir atau saat masuk dari samping.
 - [ ] Restrictions sesuai risiko nyata
 - [ ] Mode skala, bidang jarak, acuan skala, dan jalur gerak eksplisit
 - [ ] Biaya dan persetujuan tercatat
+
+## Arahan dialog dan lip-sync
+
+- Pembicara:
+- Voice ID:
+- Teks/ringkasan ucapan:
+- Emosi/intensitas:
+- Mulut mulai/berhenti:
+- Ekspresi dan gerakan tubuh:
+- Karakter yang harus diam:
+- Audio backend: dipakai / referensi / dimatikan
+- File dialog final untuk audio-driven lip-sync:

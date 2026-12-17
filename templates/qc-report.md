@@ -98,3 +98,16 @@ Isi hanya bila pemilik proyek menerima cacat secara eksplisit:
 - Alasan diterima:
 - Disetujui oleh:
 - Tanggal:
+
+## Audit Audio-First Natural Sync
+
+| Pemeriksaan | Hasil | Bukti | Perbaikan |
+|---|---|---|---|
+| Voice Bible dan Voice ID konsisten | PASS/WARN/FAIL |  |  |
+| Intonasi natural, tidak datar/robotik | PASS/WARN/FAIL |  |  |
+| Pengucapan dan jeda napas benar | PASS/WARN/FAIL |  |  |
+| Bibir mengikuti awal/akhir kalimat | PASS/WARN/FAIL |  |  |
+| Ekspresi sesuai emosi suara | PASS/WARN/FAIL |  |  |
+| Karakter diam tidak ikut berbicara | PASS/WARN/FAIL |  |  |
+| Potongan tidak di tengah kata | PASS/WARN/FAIL |  |  |
+| Volume, ducking, SFX, subtitle selaras | PASS/WARN/FAIL |  |  |

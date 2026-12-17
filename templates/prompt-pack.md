@@ -75,7 +75,11 @@ Setiap benda penting tetap terlihat di posisi dan ukuran yang direncanakan;
 tidak ada benda muncul, hilang, berpindah, berubah warna/isi, atau morphing
 tanpa sebab yang terlihat. Kaki/tangan menapak dan menyentuh benda dengan
 benar; tidak melayang, meluncur, tenggelam, atau menembus benda. Wadah tetap
-ada setelah dibuka dan tidak berubah menjadi isinya.
+ada setelah dibuka dan tidak berubah menjadi isinya. Ukuran tubuh asli tokoh
+tetap; ukuran terlihat hanya berubah bertahap bila tokoh terlihat mendekat/
+menjauh atau kamera zoom secara sebanding. Pada mode bidang terkunci tokoh
+tetap pada bidang jarak, posisi kaki, dan ukuran terlihat yang sama terhadap
+acuan skala; tidak tiba-tiba membesar di akhir atau saat masuk dari samping.
 ```
 
 ### Preview sebelum generate
@@ -102,4 +106,5 @@ ada setelah dibuka dan tidak berubah menjadi isinya.
 - [ ] Dialog sesuai durasi
 - [ ] Referensi dan rasio benar
 - [ ] Restrictions sesuai risiko nyata
+- [ ] Mode skala, bidang jarak, acuan skala, dan jalur gerak eksplisit
 - [ ] Biaya dan persetujuan tercatat

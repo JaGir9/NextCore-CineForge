@@ -34,6 +34,12 @@ Ledger ini adalah sumber kebenaran keadaan karakter, lokasi, properti, cahaya, d
 |---|---|---|---|---|---|---|---|
 | SC-001/SH-001 | PRP-001 |  |  |  |  |  |  |
 
+## Scale bible dan perspektif
+
+| Tokoh/properti | Ukuran tubuh asli relatif | Bidang jarak | Ukuran terlihat target | Acuan skala | Posisi kaki/garis lantai | Jalur gerak | Kamera | Mode skala |
+|---|---|---|---|---|---|---|---|---|
+| CHR-001 |  | belakang/tengah/depan |  |  |  | tetap/kiri-kanan/mendekat/menjauh | terkunci/pan/dolly/zoom | bidang terkunci/perspektif bergerak |
+
 ## Ledger audio
 
 | Scene | Dialog/VO | Ambience | Musik | SFX | Jembatan ke scene berikutnya |
@@ -51,5 +57,6 @@ Ledger ini adalah sumber kebenaran keadaan karakter, lokasi, properti, cahaya, d
 - [ ] Luka dan kelelahan berlanjut
 - [ ] Arah cahaya dan waktu konsisten
 - [ ] Eyeline dan arah layar masuk akal
+- [ ] Ukuran terlihat tokoh sesuai bidang jarak dan acuan skala; tidak tiba-tiba membesar/mengecil
 - [ ] Ambience dan musik memiliki jembatan
 - [ ] Exit state cocok dengan scene berikutnya

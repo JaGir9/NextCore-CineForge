@@ -9,7 +9,13 @@
 - Genre:
 - Format: film pendek / drama vertikal / komik bergerak / stickman / promo
 - Target penonton:
-- Platform utama:
+- Profil audiens ContentGuard: anak / keluarga / remaja / umum / dewasa
+- Platform utama dan negara/audiens:
+- Tujuan monetisasi: ya/tidak
+- Nilai baru bagi penonton:
+- Sudut pandang/kontribusi asli kreator:
+- Sumber materi: orisinal / AI / rekaman sendiri / stok / lisensi / izin / cuplikan
+- AI realistis, sponsor, afiliasi, orang/merek nyata: ya/tidak
 - Tanggal mulai:
 - Target selesai:
 
@@ -65,7 +71,8 @@
 - [ ] Pilot scene tersulit lulus QC
 - [ ] Batch generate dan biaya disetujui
 - [ ] Picture lock disetujui
-- [ ] Master final disetujui
+- [ ] Audit ContentGuard ide, sidik jari, dan sumber/hak lulus
+- [ ] Master final dan audit pra-upload disetujui
 
 ## Risiko utama
 
@@ -75,7 +82,10 @@
 | Biaya generate |  | Pilot, preview batch, batas percobaan |
 | Audio/dialog |  | Stem terpisah, subtitle setelah picture lock |
 | Lisensi aset |  | Daftar sumber dan izin |
+| Templat/reused/tanpa nilai |  | Sidik jari, lima tes nilai tambah, audit channel |
+| Skala tokoh |  | Bidang terkunci/perspektif bergerak dan scale bible |
+| Musik/volume |  | Peta cue, ducking, loudness, lisensi |
 
 ## Definisi selesai
 
-Proyek selesai bila master final lulus QC lima gerbang, tidak memiliki blocker terbuka, subtitle dan audio sinkron, paket delivery lengkap, dan arsip proyek dapat dibuka kembali.
+Proyek selesai bila master final lulus QC lima gerbang dan ContentGuard, tidak memiliki blocker terbuka, skala tokoh natural, musik/volume seimbang, subtitle dan audio sinkron, paket delivery lengkap, dan arsip proyek dapat dibuka kembali.

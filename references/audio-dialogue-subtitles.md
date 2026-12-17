@@ -50,14 +50,80 @@ Voice cloning hanya dipakai untuk suara yang pemiliknya memberi izin. Simpan cat
 
 ## 4. Musik dan SFX
 
-- Musik dipilih berdasarkan fungsi emosi dan ritme, bukan sekadar mengisi kekosongan.
+Musik disesuaikan di tiga tahap:
+
+1. **Sebelum pembuatan video:** tentukan fungsi, suasana, tempo, energi,
+   instrumen, titik aksen, dan kebutuhan kejelasan dialog/narasi. Untuk video
+   menyanyi, menari, atau lip-sync, musik dikunci lebih dulu agar bibir dan
+   gerakan tubuh mengikuti lagu/ketukan.
+2. **Per adegan:** atur emosi, intensitas, jeda, dan aksen. Utamakan satu
+   tema utama dengan variasi intensitas/instrumentasi, bukan mengganti lagu
+   total setiap klip tanpa alasan cerita.
+3. **Saat penggabungan/editing:** potong pada beat/frasa, crossfade antar-klip,
+   ducking di bawah dialog/narasi, sinkronisasi SFX, penyamaan volume, dan
+   akhir musik yang selesai bersama video.
+
+Gunakan [peta musik per adegan](../templates/music-cue-sheet.md) untuk
+mencatat suasana, tempo, intensitas, titik aksen, jeda, ducking, SFX, sumber,
+dan lisensi setiap cue.
+
+Contoh edukasi anak: pembuka ceria ringan; saat menebak musik mengecil atau
+berhenti sebentar; telur terbuka dengan bunyi pop dan aksen kecil; warna
+disebutkan dengan melodi naik; penutup kembali ke tema utama lebih meriah.
+
+Contoh drama: penghinaan dengan musik rendah/tegang; tokoh penting masuk
+dengan jeda; identitas terungkap dengan aksen kuat; cliffhanger dengan musik
+naik lalu dipotong secara disengaja.
+
+Aturan lain:
+
+- Musik dipilih berdasarkan fungsi emosi dan ritme, bukan sekadar mengisi
+  kekosongan.
 - Potong atau crossfade musik pada beat/frasa.
 - Turunkan musik saat dialog penting melalui ducking manual atau sidechain.
 - SFX dampak harus sinkron dengan impact frame.
 - Jangan menumpuk musik, ambience keras, dan dialog pada frekuensi yang sama.
 - Catat lisensi musik/SFX, sumber, tanggal perolehan, dan batas penggunaan.
+- Audio bawaan hasil generate jangan dipakai apa adanya tanpa audit: musik,
+  ambience, dan volume antar-klip dapat berbeda serta haknya belum tentu
+  jelas. Utamakan visual digabung dulu, lalu narasi, musik orisinal/berlisensi,
+  ambience, dan SFX disusun sebagai stem terpisah.
 
-Musik hasil generate tetap perlu dicatat backend, prompt/parameter penting, dan syarat penggunaan yang berlaku saat dibuat.
+Musik hasil generate tetap perlu dicatat backend, prompt/parameter penting,
+syarat penggunaan komersial, dan apakah musik menjadi fokus utama yang
+memerlukan pengungkapan AI menurut platform.
+
+### Volume musik terhadap narasi/dialog
+
+Dialog/narasi adalah acuan 100%. Persentase berikut adalah titik awal
+amplitudo di editor, bukan persentase keras yang dirasakan telinga:
+
+| Lapisan | Saat ada narasi/dialog | Saat tidak ada narasi/dialog |
+|---|---:|---:|
+| Musik sederhana tanpa lirik | 15–22% | 25–40% |
+| Musik ramai atau berlirik | 10–15% | 20–35% |
+| Ambience | 3–8% | 8–15% |
+| SFX kecil | 10–20% | 15–30% |
+| Aksen penting singkat | 20–35% | 30–45% |
+
+Untuk edukasi anak dengan musik instrumental ceria, mulai sekitar 16–20%
+selama narasi, lalu naikkan di jeda dan penutup. Angka 16% bukan berarti
+musik terdengar hanya 16% sekeras narasi; itu penurunan amplitudo sekitar
+16 dB dan melodi/ritmenya biasanya tetap jelas sebagai latar.
+
+Persentase tidak boleh dipakai membabi buta. Bila musik sumber sudah pelan,
+menerapkan 16% lagi dapat membuatnya kekecilan. Bila musik sumber sangat
+keras/ramai, 20% dapat tetap menutupi kata. Nilai hasil akhirnya dengan
+telinga dan meter:
+
+- bila musik dimatikan lalu suasana hampir tidak berubah, musik kekecilan;
+- bila penonton harus berkonsentrasi menangkap kata, musik kebesaran;
+- yang benar: musik terasa hadir, kata langsung jelas di speaker ponsel
+  pada volume rendah.
+
+Perubahan volume harus bertahap: musik turun sesaat sebelum narasi mulai,
+stabil selama narasi, lalu naik perlahan setelah narasi selesai. Hindari
+pumping ducking yang terdengar naik-turun setiap kata.
 
 ## 5. Mixing
 
@@ -83,7 +149,14 @@ Untuk master final:
 4. Ukur ulang file hasil render, bukan hanya timeline.
 5. Catat target platform dalam delivery checklist.
 
-Target loudness mengikuti platform tujuan. Jangan memakai satu angka untuk semua distribusi tanpa memeriksa ketentuan terbaru platform. True peak harus menyisakan headroom agar encode turunan tidak clipping.
+Target loudness mengikuti platform tujuan. Jangan memakai satu angka untuk
+semua distribusi tanpa memeriksa ketentuan terbaru platform. Sebagai patokan
+awal master YouTube, gunakan sekitar **-14 LUFS integrated** dan true peak
+maksimal **-1 dBTP**, lalu verifikasi ketentuan platform saat delivery.
+Master -16 LUFS aman dari clipping tetapi dapat terdengar sedikit lebih
+pelan; naikkan keseluruhan mix sekitar 2 dB hanya setelah keseimbangan
+narasi-musik benar, bukan dengan menaikkan musik saja. True peak harus
+menyisakan headroom agar encode turunan tidak clipping.
 
 ## 7. Subtitle
 

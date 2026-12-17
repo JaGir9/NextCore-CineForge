@@ -14,6 +14,7 @@ Simpan paket berikut:
 - storyboard dan continuity ledger final;
 - laporan QC final;
 - daftar lisensi aset, musik, font, dan backend;
+- ledger sidik jari konten, ledger sumber/hak, izin, dan laporan ContentGuard;
 - checksum file master;
 - catatan versi dan tanggal render.
 
@@ -55,7 +56,11 @@ Crop vertikal dari landscape harus memeriksa wajah, tangan, properti, dan subtit
 
 ## 5. Loudness dan subtitle
 
-- Target loudness mengikuti platform.
+- Target loudness mengikuti platform; patokan awal YouTube sekitar
+  -14 LUFS integrated dan true peak maksimal -1 dBTP, diverifikasi ulang
+  saat delivery.
+- Musik mengikuti peta cue per adegan; volume di bawah narasi/dialog dan
+  naik bertahap di jeda/penutup.
 - True peak menyisakan headroom untuk encode ulang platform.
 - Sediakan subtitle terpisah bila memungkinkan.
 - Versi burned-in dibuat untuk platform yang tidak menampilkan subtitle dengan baik.
@@ -71,8 +76,10 @@ Siapkan:
 - bahasa dan subtitle;
 - kredit kreator/aset bila diwajibkan;
 - peringatan konten bila relevan;
-- penanda konten AI bila diwajibkan platform/hukum;
-- lisensi musik dan aset;
+- penetapan audiens, termasuk made for kids bila sesuai;
+- pengungkapan AI realistis bila konten tampak seperti kejadian/orang nyata;
+- pernyataan sponsor, endorsement, produk gratis, dan afiliasi;
+- lisensi musik dan aset serta atribusi yang diwajibkan;
 - jadwal dan wilayah distribusi.
 
 Jangan memakai judul, thumbnail, musik, atau klaim yang menyesatkan. Kredit atribusi mengikuti lisensi sumber yang benar-benar dipakai.
@@ -84,6 +91,10 @@ Jangan memakai judul, thumbnail, musik, atau klaim yang menyesatkan. Kredit atri
 - Periksa subtitle dan area aman.
 - Dengarkan dialog pada speaker ponsel.
 - Pastikan thumbnail tidak menjanjikan adegan yang tidak ada.
+- Jalankan audit ContentGuard pada video dan channel: anti-templat,
+  reused, nilai tambah, hak, keselamatan audiens, kelayakan pengiklan,
+  spam/clickbait, AI realistis, dan sponsor.
+- Periksa skala tokoh antar-klip dan volume musik terhadap narasi/dialog.
 - Pastikan file yang diunggah adalah versi yang disetujui.
 - Simpan tautan/ID publikasi setelah unggah.
 - Catat masalah platform seperti kompresi, copyright claim, atau subtitle hilang.

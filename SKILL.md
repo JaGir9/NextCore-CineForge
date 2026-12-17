@@ -1,9 +1,11 @@
 # NextCore CineForge
 
 Gunakan skill ini untuk memproduksi film animasi, komik bergerak, drama
-vertikal, video stickman/faceless, dan video promosi render kode dengan
-karakter konsisten, kontinuitas scene kuat, penggabungan rapi, dan QC yang
-dapat diaudit.
+vertikal, video stickman/faceless, edukasi anak/keluarga, drama umum/dewasa,
+review, kompilasi bertransformasi, dan video promosi render kode dengan
+karakter konsisten, kontinuitas scene kuat, penggabungan rapi, QC yang dapat
+diaudit, serta ContentGuard Universal untuk orisinalitas, nilai tambah, hak
+sumber, dan keamanan monetisasi.
 
 ## Aturan pengendali
 
@@ -22,6 +24,13 @@ dapat diaudit.
   musik, suara, font, gambar, dan footage.
 - Jangan menaruh password, API key, token sesi, atau data akun privat dalam
   prompt, project JSON, laporan, nama file, atau repository.
+- ContentGuard Universal adalah gerbang wajib dari ide sampai pra-upload
+  untuk semua audiens dan genre: cegah konten templat, generik, repetitif,
+  duplikat, reused content, dan tanpa nilai tambah; audit hak cuplikan/aset,
+  keselamatan audiens, kelayakan pengiklan, metadata, pengungkapan AI
+  realistis, dan sponsor. Perubahan kosmetik tidak dihitung sebagai nilai
+  tambah. Baca [ContentGuard Universal](references/contentguard-universal.md)
+  dan [cuplikan, hak, dan nilai tambah](references/clip-source-rights-and-value.md).
 - Kealamian visual adalah blocker. Gambar/video tidak boleh ambigu atau
   aneh: benda tidak muncul, hilang, berpindah, berubah ukuran, atau morphing
   tanpa sebab terlihat; tubuh tidak melayang/menembus benda; gerakan dan
@@ -31,6 +40,11 @@ dapat diaudit.
 
 ## Routing modul
 
+- Baca [ContentGuard Universal](references/contentguard-universal.md) untuk
+  profil audiens, tes nilai tambah, sidik jari anti-templat, audit channel,
+  keselamatan, kelayakan pengiklan, metadata, AI realistis, dan sponsor.
+- Baca [cuplikan, hak, dan nilai tambah](references/clip-source-rights-and-value.md)
+  bila memakai materi pihak ketiga, musik/cover, dubbing, remix, atau reupload.
 - Baca [intake dan mode](references/intake-and-modes.md) untuk memilih mode
   film animasi, komik bergerak, drama vertikal, aksi/kultivasi, stickman,
   promo, atau animatic.
@@ -59,8 +73,12 @@ dapat diaudit.
 - Baca [kealamian dan anti-ambiguitas](references/naturalness-anti-ambiguity.md)
   untuk permanensi benda, kontak fisik, sebab-akibat gerakan, set terkunci,
   contact sheet rapat, klasifikasi keanehan, dan tangga perbaikannya.
+- Baca [kontinuitas skala dan perspektif](references/scale-perspective-continuity.md)
+  untuk mode bidang terkunci, perspektif bergerak, scale bible, dan blocker
+  tokoh tiba-tiba membesar/mengecil.
 - Baca [audio, dialog, dan subtitle](references/audio-dialogue-subtitles.md)
-  untuk stem, voice-over, ambience, musik, ducking, loudness, dan subtitle.
+  untuk stem, voice-over, ambience, peta musik per adegan, volume musik,
+  ducking, loudness, dan subtitle.
 - Baca [kegagalan dan perbaikan](references/failure-repair.md) untuk kode
   kegagalan, tangga perbaikan, dan kapan shot harus dirancang ulang.
 - Baca [aksi dan kultivasi](references/combat-cultivation.md) untuk
@@ -76,16 +94,24 @@ dapat diaudit.
 
 1. Buat atau baca brief proyek dengan
    [template project brief](templates/project-brief.md). Catat tujuan,
-   penonton, durasi, rasio, gaya, bahasa, backend yang tersedia, anggaran
-   generate, dan platform tujuan.
+   audiens, genre, durasi, rasio, gaya, bahasa, backend yang tersedia,
+   anggaran generate, platform, tujuan monetisasi, dan sumber materi.
+   Jalankan intake ContentGuard dan tulis nilai baru yang diterima penonton.
 2. Inisialisasi proyek dengan
    `python3 ~/workspace/custom-skills/nextcore_cineforge/scripts/init_project.py <folder-proyek> --title "<judul>"`
    bila proyek belum memiliki struktur dan `project.json`.
 3. Kunci cerita dan daftar scene. Setiap scene memiliki fungsi dramatik,
    keadaan masuk, perubahan, keadaan keluar, dan transisi berikutnya.
+   Catat sidik jari konten di
+   [ledger sidik jari](templates/content-fingerprint-ledger.md), bandingkan
+   dengan video sebelumnya, dan luluskan lima tes nilai tambah. Audit semua
+   cuplikan/aset pihak ketiga di
+   [ledger sumber dan hak](templates/source-rights-ledger.md) sebelum produksi.
 4. Buat [character bible](templates/character-bible.md) dan
-   [continuity ledger](templates/continuity-ledger.md). Setujui anchor
-   karakter sebelum storyboard final.
+   [continuity ledger](templates/continuity-ledger.md), termasuk scale bible:
+   ukuran tubuh asli, bidang jarak, acuan skala, posisi kaki, jalur gerak,
+   dan mode bidang terkunci/perspektif bergerak. Setujui anchor karakter
+   sebelum storyboard final.
 5. Buat [storyboard](templates/storyboard.md) dan
    [shot card](templates/shot-card.md). Segment generate umumnya 5–15 detik,
    cut 2–5 detik, satu aksi utama dan satu gerakan kamera utama per shot.
@@ -110,10 +136,16 @@ dapat diaudit.
     transisi berdasarkan hubungan scene, lalu rakit assembly awal.
 14. QC sambungan dan urutan scene. Periksa identitas, pakaian, properti,
     cahaya, arah gerak, eyeline, ritme, dialog, ambience, dan frame duplikat.
-15. Selesaikan audio stems, subtitle, loudness, dan color finishing.
-16. Decode dan tonton master penuh. Gunakan
-    [delivery checklist](templates/delivery-checklist.md) sebelum menyatakan
-    film selesai.
+15. Selesaikan audio stems berdasarkan
+    [peta musik per adegan](templates/music-cue-sheet.md): musik dirancang
+    sebelum produksi, disesuaikan per adegan, lalu dipotong, di-ducking, dan
+    disamakan volumenya saat penggabungan. Selesaikan subtitle, loudness,
+    dan color finishing.
+16. Decode dan tonton master penuh. Jalankan audit pra-upload
+    [ContentGuard](templates/contentguard-audit.md) pada video dan channel,
+    termasuk audiens, hak, metadata, pengungkapan AI realistis, dan sponsor.
+    Gunakan [delivery checklist](templates/delivery-checklist.md) sebelum
+    menyatakan film siap upload/selesai.
 
 ## Konsistensi karakter dan scene
 
@@ -153,8 +185,11 @@ dapat diaudit.
   bawah 70 digenerate ulang.
 - Blocker mengalahkan skor: wajah berganti, karakter tambahan, jari tambahan
   yang jelas, properti penting muncul/hilang/berpindah/berubah tanpa sebab,
+  tokoh tiba-tiba membesar/mengecil tanpa jalur perspektif yang terlihat,
   tubuh melayang atau menembus benda, gerakan tanpa sebab-akibat, dialog
-  salah, teks/watermark mengganggu, atau sambungan rusak.
+  salah, teks/watermark mengganggu, sambungan rusak, cuplikan utama tanpa
+  dasar hak, kompilasi tanpa nilai tambah, video hampir identik dengan
+  sebelumnya, atau metadata/sponsor/AI realistis yang menyesatkan.
 - Tonton klip pada kecepatan normal, lambat untuk wajah/tangan, tanpa suara
   untuk visual, dan audio saja untuk dialog/musik.
 - Metrik otomatis seperti black/freeze/silence/loudness adalah peringatan,
@@ -175,6 +210,9 @@ dapat diaudit.
 - `scripts/normalize_clip.py` membuat mezzanine seragam.
 - `scripts/assemble_timeline.py` merakit EDL hard cut dan crossfade.
 - `scripts/score_qc.py` menghitung skor berbobot dan blocker override.
+- `scripts/audit_content_similarity.py` membandingkan sidik jari judul,
+  hook, masalah, mekanisme, beat, dialog/naskah, visual, audio, dan hasil;
+  menandai variasi kosmetik serta file duplikat persis melalui hash.
 
 Script hanya memakai Python standard library dan ffmpeg/ffprobe lokal. Script
 tidak mengakses jaringan atau kredensial. Generate eksternal tetap memerlukan
@@ -188,6 +226,8 @@ alat, connector, browser, atau akun yang diizinkan secara terpisah.
   data proyek.
 - Contoh storyboard dan laporan QC menunjukkan tingkat detail yang diharapkan
   sebelum produksi penuh.
+- Lihat [contoh audit ContentGuard](examples/sample-contentguard-audit.md)
+  untuk edukasi anak, drama templat, kompilasi cuplikan, dan review.
 
 ## Batas hasil
 

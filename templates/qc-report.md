@@ -49,6 +49,21 @@ Contact sheet rapat minimal 2 frame/detik: ya/tidak — file:
 | Roda/kendaraan/mesin selaras dengan penggeraknya | PASS/WARN/FAIL |  |  |
 | Latar, pintu/jendela, dan ornamen tidak berubah sendiri | PASS/WARN/FAIL |  |  |
 | Sambungan tidak membuat posisi tokoh/benda ambigu | PASS/WARN/FAIL |  |  |
+| Skala tokoh sesuai bidang jarak/acuan; tidak tiba-tiba besar/kecil | PASS/WARN/FAIL |  |  |
+| Musik per adegan, volume, dan ducking seimbang | PASS/WARN/FAIL |  |  |
+
+## Audit ContentGuard
+
+| Pemeriksaan | Hasil | Bukti | Perbaikan |
+|---|---|---|---|
+| Orisinalitas dan nilai tambah | PASS/WARN/FAIL |  |  |
+| Variasi anti-templat/duplikat | PASS/WARN/FAIL |  |  |
+| Hak cuplikan/aset/musik | PASS/WARN/FAIL |  |  |
+| Keamanan audiens | PASS/WARN/FAIL |  |  |
+| Kelayakan pengiklan | PASS/WARN/FAIL |  |  |
+| Metadata/clickbait/engagement | PASS/WARN/FAIL |  |  |
+| Pengungkapan AI realistis/sponsor | PASS/WARN/FAIL |  |  |
+| Simulasi reviewer video + channel | PASS/WARN/FAIL |  |  |
 
 ## Temuan
 

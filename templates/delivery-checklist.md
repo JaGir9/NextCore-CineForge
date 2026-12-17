@@ -13,9 +13,10 @@
 
 ## Audio dan subtitle
 
-- [ ] Dialog jelas
-- [ ] Ambience dan musik tidak menutupi dialog
-- [ ] Loudness sesuai platform
+- [ ] Dialog jelas di speaker ponsel volume rendah
+- [ ] Musik mengikuti peta cue per adegan dan tidak menutupi dialog/narasi
+- [ ] Volume musik naik/turun bertahap; tidak pumping atau melompat antar-klip
+- [ ] Loudness sesuai platform (patokan awal YouTube sekitar -14 LUFS)
 - [ ] True peak menyisakan headroom
 - [ ] Tidak ada clipping/silence tak disengaja
 - [ ] Subtitle sinkron dan terbaca
@@ -35,9 +36,14 @@
 - [ ] Thumbnail sesuai isi
 - [ ] Kredit/atribusi lengkap
 - [ ] Lisensi musik/font/aset tercatat
-- [ ] Penanda konten AI diperiksa
+- [ ] Penetapan audiens/made for kids akurat
+- [ ] Pengungkapan AI realistis diperiksa
+- [ ] Sponsor/endorsement/afiliasi diungkapkan bila berlaku
 - [ ] Peringatan konten diperiksa
-- [ ] Tidak ada klaim menyesatkan
+- [ ] Tidak ada klaim, judul, thumbnail, tag, atau tautan menyesatkan
+- [ ] Audit ContentGuard video + channel selesai
+- [ ] Sidik jari anti-templat dan ledger sumber/hak lengkap
+- [ ] Skala tokoh antar-klip natural
 
 ## Arsip
 
@@ -47,7 +53,7 @@
 - [ ] Storyboard dan continuity ledger
 - [ ] Prompt pack dan take log
 - [ ] Laporan QC final
-- [ ] Daftar lisensi
+- [ ] Daftar lisensi, izin, ledger sumber/hak, dan laporan ContentGuard
 - [ ] Salinan cadangan
 
 ## Persetujuan

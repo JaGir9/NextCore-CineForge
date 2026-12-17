@@ -97,6 +97,15 @@ Setiap perubahan harus mempunyai sebab yang terlihat:
 - Aksi yang sama tidak terulang, terbalik, atau selesai dua kali karena
   sambungan klip.
 
+## Skala dan perspektif
+
+Ukuran tubuh asli tokoh tetap; ukuran terlihat hanya berubah karena jarak
+ke kamera, zoom/framing, atau cut yang disengaja. Mode bidang terkunci
+adalah default untuk edukasi anak, mainan, dan set berproperti penting.
+Mode perspektif bergerak mewajibkan jalur mendekat/menjauh yang terlihat,
+perubahan bertahap, posisi kaki selaras, dan acuan skala konsisten. Detail
+wajib ada di [kontinuitas skala dan perspektif](scale-perspective-continuity.md).
+
 ## Aturan ruang dan sambungan
 
 - Posisi kiri-kanan, arah hadap, eyeline, dan arah gerak konsisten dengan
@@ -152,6 +161,8 @@ Selain sampling standar QC lima gerbang, lakukan pemeriksaan berikut:
 ### Blocker — wajib diperbaiki
 
 - benda penting muncul, hilang, berpindah, atau berubah ukuran sendiri;
+- tokoh tiba-tiba membesar/mengecil atau masuk dari samping raksasa padahal
+  properti/latar dan bidang jaraknya tidak berubah;
 - wajah/tubuh morphing atau anatomi cacat terlihat;
 - kaki/tangan melayang, menembus benda, atau tidak menopang aksi;
 - tokoh teleportasi atau arah gerak berubah mustahil;

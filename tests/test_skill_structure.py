@@ -33,6 +33,9 @@ REQUIRED_FILES = [
     "references/stitching-editing.md",
     "references/qc-five-gates.md",
     "references/naturalness-anti-ambiguity.md",
+    "references/contentguard-universal.md",
+    "references/clip-source-rights-and-value.md",
+    "references/scale-perspective-continuity.md",
     "references/audio-dialogue-subtitles.md",
     "references/failure-repair.md",
     "references/combat-cultivation.md",
@@ -49,10 +52,16 @@ REQUIRED_FILES = [
     "templates/qc-report.md",
     "templates/take-log.md",
     "templates/delivery-checklist.md",
+    "templates/content-fingerprint-ledger.md",
+    "templates/source-rights-ledger.md",
+    "templates/contentguard-audit.md",
+    "templates/permission-request.md",
+    "templates/music-cue-sheet.md",
     "examples/README.md",
     "examples/pilot-project.json",
     "examples/sample-storyboard.md",
     "examples/sample-qc-report.md",
+    "examples/sample-contentguard-audit.md",
     "schemas/project.schema.json",
     "scripts/init_project.py",
     "scripts/validate_project.py",
@@ -62,7 +71,9 @@ REQUIRED_FILES = [
     "scripts/normalize_clip.py",
     "scripts/assemble_timeline.py",
     "scripts/score_qc.py",
+    "scripts/audit_content_similarity.py",
     "tests/test_scripts.py",
+    "tests/test_contentguard.py",
 ]
 
 REQUIRED_PHRASES = {
@@ -78,6 +89,11 @@ REQUIRED_PHRASES = {
         "Seedance",
         "Kling",
         "Veo",
+        "ContentGuard Universal",
+        "reused content",
+        "nilai tambah",
+        "bidang terkunci",
+        "peta musik per adegan",
     ],
     "references/qc-five-gates.md": [
         "Gerbang 1",
@@ -94,6 +110,37 @@ REQUIRED_PHRASES = {
         "contact sheet rapat",
         "morphing",
         "blocker",
+    ],
+    "references/contentguard-universal.md": [
+        "templat",
+        "reused content",
+        "tes hapus sumber",
+        "tes tukar variabel",
+        "tes tonton berurutan",
+        "pengungkapan AI realistis",
+        "made for kids",
+        "blocker",
+    ],
+    "references/clip-source-rights-and-value.md": [
+        "bukan izin",
+        "kredit",
+        "izin",
+        "lisensi",
+        "penggunaan wajar",
+        "kompilasi",
+    ],
+    "references/scale-perspective-continuity.md": [
+        "ukuran tubuh asli",
+        "bidang terkunci",
+        "perspektif bergerak",
+        "scale bible",
+        "blocker",
+    ],
+    "references/audio-dialogue-subtitles.md": [
+        "peta musik per adegan",
+        "16–20%",
+        "-14 LUFS",
+        "ducking",
     ],
     "references/stitching-editing.md": [
         "mezzanine",
@@ -140,6 +187,11 @@ def main() -> int:
         fail("skill.yaml name does not match folder")
     if "include_in_prompt: true" not in skill_yaml:
         fail("skill.yaml must include the skill in prompt")
+    if not re.search(r"^version:\s*1\.2\.0\s*$", skill_yaml, re.M):
+        fail("skill.yaml version must be 1.2.0")
+    changelog = (ROOT / "CHANGELOG.md").read_text(encoding="utf-8")
+    if "## 1.2.0 - 2026-12-17" not in changelog:
+        fail("CHANGELOG.md missing 1.2.0 entry")
 
     for relative, phrases in REQUIRED_PHRASES.items():
         text = (ROOT / relative).read_text(encoding="utf-8").lower()

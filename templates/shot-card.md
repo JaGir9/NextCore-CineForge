@@ -36,6 +36,12 @@
 - Cahaya:
 - Warna/gaya:
 - Latar:
+- Mode skala: bidang terkunci / perspektif bergerak
+- Bidang jarak awal/akhir:
+- Ukuran terlihat awal/akhir:
+- Acuan skala yang terlihat:
+- Posisi kaki/garis lantai:
+- Jalur gerak tokoh:
 
 ## Aset
 
@@ -57,7 +63,10 @@
 - Dialog:
 - Voice-over:
 - Ambience:
-- Musik:
+- Musik/cue ID:
+- Suasana, tempo, intensitas, aksen/jeda:
+- Volume musik saat bicara/jeda:
+- Ducking/fade:
 - SFX:
 - J-cut/L-cut:
 
@@ -76,6 +85,8 @@
 | Tangan/properti rusak |  |  |  |
 | Benda muncul/hilang/berpindah sendiri |  |  |  |
 | Melayang/menembus benda/kontak fisik salah |  |  |  |
+| Tokoh tiba-tiba membesar/mengecil |  |  | Scale bible, bidang terkunci |
+| Musik menutupi narasi/dialog |  |  | Peta cue dan ducking |
 | Gerakan terlalu kompleks |  |  |  |
 
 ## QC

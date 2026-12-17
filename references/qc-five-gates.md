@@ -12,7 +12,13 @@ QC NextCore-CineForge dilakukan pada lima gerbang. Klip tidak boleh melompat ger
 - Maksimal tiga percobaan untuk shot yang sama sebelum desain shot diubah.
 - Kealamian adalah blocker. Pemeriksaan detail permanensi benda, kontak
   fisik, sebab-akibat gerakan, dan anti-ambiguitas mengikuti
-  `naturalness-anti-ambiguity.md`.
+  `naturalness-anti-ambiguity.md`; skala dan perspektif mengikuti
+  `scale-perspective-continuity.md`.
+- ContentGuard Universal berjalan menyertai lima gerbang: ide/naskah dan
+  sidik jari anti-templat di Gerbang 1, hak aset/cuplikan sebelum produksi,
+  nilai tambah selama assembly, dan audit video+channel sebelum upload di
+  Gerbang 5. Lihat `contentguard-universal.md` dan
+  `clip-source-rights-and-value.md`.
 
 ## Gerbang 1 — Pra-generate
 
@@ -35,6 +41,12 @@ Periksa rencana sebelum memakai kredit/waktu generate.
   tidak ada benda yang direncanakan muncul/hilang tanpa sebab terlihat.
 - Scene berproperti penting memakai set terkunci atau jembatan ruang yang
   jelas bila angle berubah.
+- Profil audiens, nilai baru, sidik jari konten, dan perbandingan dengan
+  video sebelumnya tercatat; lima tes nilai tambah lulus.
+- Semua cuplikan/aset pihak ketiga mempunyai ledger sumber, dasar hak,
+  batas izin/lisensi, dan transformasi yang jelas.
+- Mode skala dipilih: bidang terkunci atau perspektif bergerak, lengkap
+  dengan bidang jarak, acuan skala, posisi kaki, dan jalur gerak.
 
 ### Keputusan
 
@@ -57,6 +69,7 @@ Periksa character sheet, location plate, prop sheet, dan keyframe sebelum video 
 - Tangan dan properti yang terlihat tidak cacat.
 - Tidak ada teks acak, watermark, karakter tambahan, atau benda mustahil.
 - Keyframe awal dan akhir cukup berbeda untuk memberi ruang gerakan, tetapi tidak memaksa morphing besar.
+- Ukuran terlihat tokoh sesuai scale bible dan acuan properti di bidang yang sama.
 
 Keyframe yang gagal harus diperbaiki sebagai gambar. Memperbaiki gambar diam hampir selalu lebih murah daripada mengulang video.
 
@@ -105,7 +118,11 @@ berpindah tempat.
   atau perubahannya disebabkan aksi yang terlihat;
 - kaki/tangan menapak dan menopang aksi tanpa melayang atau menembus benda;
 - wadah tetap ada setelah isinya keluar dan tidak morphing menjadi isinya;
-- roda, kendaraan, dan mesin bergerak selaras dengan penggeraknya.
+- roda, kendaraan, dan mesin bergerak selaras dengan penggeraknya;
+- ukuran terlihat tokoh hanya berubah karena jalur mendekat/menjauh,
+  zoom/framing sebanding, atau cut close-up yang disengaja;
+- musik mengikuti peta cue, tidak menutupi narasi/dialog, dan volumenya
+  berubah bertahap antar-adegan.
 
 ## Gerbang 4 — Sequence dan sambungan
 
@@ -130,7 +147,10 @@ Untuk setiap sambungan, periksa:
 - Tidak ada frame duplikat, black frame, freeze, atau silence tak disengaja.
 - Dialog tidak terpotong dan ambience tidak berhenti mendadak.
 - Ritme scene dan keseluruhan film tidak datar.
-- Musik dipotong pada beat atau dijembatani dengan benar.
+- Musik dipotong pada beat/frasa atau dijembatani dengan benar; ducking
+  dan volume antar-klip tidak melompat.
+- Frame terakhir dan pertama sambungan mempunyai skala tokoh, posisi kaki,
+  framing, dan ukuran properti yang menyambung.
 - Subtitle tidak berubah terlalu cepat atau menutupi wajah penting.
 
 ## Gerbang 5 — Master final
@@ -153,6 +173,10 @@ Periksa file yang benar-benar akan diserahkan, bukan hanya timeline.
 - Cerita, emosi, ritme, dan ending terbaca.
 - Tidak ada scene yang lulus teknis tetapi merusak kontinuitas.
 - Semua blocker sudah tertutup atau diterima secara eksplisit oleh pemilik proyek.
+- Audit ContentGuard pra-upload PASS/WARN yang diterima secara eksplisit:
+  orisinalitas, variasi, nilai tambah, hak, keamanan audiens, kelayakan
+  pengiklan, metadata, pengungkapan AI realistis, dan sponsor.
+- Simulasi reviewer dilakukan pada video dan lima video terakhir channel.
 
 ## Skor per scene
 
@@ -193,7 +217,14 @@ Contoh blocker:
 - exit state tidak tercapai sehingga sambungan rusak;
 - teks acak/watermark mengganggu;
 - black frame, freeze, audio clipping, atau file rusak;
-- sambungan scene menimbulkan lompatan identitas/ruang yang tidak disengaja.
+- sambungan scene menimbulkan lompatan identitas/ruang yang tidak disengaja;
+- tokoh tiba-tiba membesar/mengecil atau masuk dari samping dengan skala
+  yang tidak sesuai bidang jaraknya;
+- cuplikan utama tanpa dasar hak, kompilasi tanpa nilai tambah, atau video
+  hampir identik dengan video sebelumnya;
+- audiens anak terpapar tema dewasa/berbahaya/iklan terselubung;
+- clickbait, manipulasi engagement, peniruan identitas, atau pengungkapan
+  AI realistis/sponsor yang wajib tetapi disembunyikan.
 
 Blocker dicatat dengan kode failure, timestamp, frame bukti, dan rute perbaikan.
 

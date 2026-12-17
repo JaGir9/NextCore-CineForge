@@ -1,5 +1,30 @@
 # Changelog
 
+## 1.2.0 - 2026-12-17
+
+- Added ContentGuard Universal for child, family, teen, general, and adult
+  audiences across education, drama, horror, motivation, finance, gaming,
+  review, reaction, commentary, compilation, music, faceless, and AI video.
+- Added anti-template, generic, repetitive, duplicate, reused-content, and
+  low/no-value audits with five value-add tests, content fingerprints,
+  channel-level reviewer simulation, and PASS/WARN/FAIL blockers.
+- Added clip/source rights workflow covering public-video misconceptions,
+  permission, licenses, attribution, fair-use risk limits, music/voice,
+  dubbing, remix, reupload, privacy, trademarks, AI disclosure, sponsorship,
+  spam/clickbait, advertiser suitability, and appeal evidence.
+- Added scale-and-perspective continuity: fixed physical size, apparent size
+  by camera distance, locked-plane mode for children's education/props,
+  moving-perspective mode for drama, scale bible, boundary QC, and blockers
+  for sudden resizing.
+- Added per-scene music cue sheet and volume guidance: plan music before
+  production, adapt it per scene, then cut/duck/level it during assembly;
+  dialogue remains the reference and YouTube masters start around -14 LUFS
+  with true peak at or below -1 dBTP.
+- Added fingerprint, source-rights, ContentGuard audit, permission-request,
+  and music-cue templates; a worked ContentGuard example; and
+  `audit_content_similarity.py` with cosmetic-variation and exact-duplicate
+  hash detection.
+
 ## 1.1.0 - 2026-12-17
 
 - Added mandatory naturalness and anti-ambiguity module learned from the

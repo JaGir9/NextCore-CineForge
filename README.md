@@ -1,13 +1,16 @@
 # NextCore CineForge
 
-**AI Film Production, Continuity & QC Engine**
+**AI Film Production, Continuity, ContentGuard & QC Engine**
+
+Versi **1.2.0**
 
 NextCore CineForge adalah skill produksi film AI berbahasa Indonesia untuk
 film animasi, komik bergerak, drama vertikal, video stickman/faceless, dan
 video promosi render kode. Skill ini menggabungkan penyutradaraan, penguncian
 karakter, storyboard, keyframe bersama, prompt multi-backend, manajemen take,
 penggabungan scene, QC lima gerbang, penyelesaian audio/subtitle, dan
-penyerahan platform dalam satu alur modular.
+penyerahan platform, serta ContentGuard Universal untuk orisinalitas,
+nilai tambah, hak sumber, dan keamanan monetisasi dalam satu alur modular.
 
 Fokus utamanya bukan sekadar menghasilkan klip. Fokusnya adalah membuat
 seluruh scene terasa berasal dari film yang sama: wajah, rambut, pakaian,
@@ -40,15 +43,28 @@ frame pertama sampai frame terakhir.
    2 frame per detik untuk video pendek/properti penting.
 9. **Biaya dikendalikan.** Jumlah generate dan estimasi biaya ditampilkan
    sebelum batch berbayar.
-10. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
+10. **ContentGuard Universal.** Semua audiens dan genre diperiksa terhadap
+    konten templat, generik, repetitif, duplikat, reused content, dan tanpa
+    nilai tambah; hak cuplikan/aset, keselamatan audiens, kelayakan
+    pengiklan, metadata, pengungkapan AI realistis, dan sponsor diaudit dari
+    ide sampai pra-upload. Perubahan kosmetik tidak dihitung sebagai
+    transformasi.
+11. **Skala perspektif terkunci.** Ukuran tubuh asli tokoh tetap; ukuran
+    terlihat hanya berubah bertahap karena jarak kamera atau framing.
+    Edukasi anak/mainan memakai mode bidang terkunci sebagai default.
+12. **Musik per adegan.** Musik dirancang sebelum produksi, disesuaikan per
+    adegan, lalu dipotong, di-ducking, dan disamakan volumenya saat
+    penggabungan agar narasi/dialog tetap jelas.
+13. **Backend tidak mengikat proyek.** Storyboard yang sama dapat
     dikompilasi untuk Muse Video, Seedance, Kling, Veo, generator generik,
     animatic, atau render kode.
 
 ## Alur produksi
 
 ```text
-Brief
-  -> konsep dan naskah
+Brief + intake ContentGuard
+  -> konsep, nilai tambah, sidik jari anti-templat, audit sumber/hak
+  -> naskah
   -> character bible + art/continuity bible
   -> storyboard + keyframe bersama
   -> pilot scene tersulit
@@ -56,8 +72,9 @@ Brief
   -> generate segment dan manajemen take
   -> QC tiap klip
   -> normalisasi mezzanine
-  -> stitching scene + audio stems + subtitle
-  -> QC sambungan dan film penuh
+  -> stitching scene + peta musik/audio stems + subtitle
+  -> QC sambungan, skala, dan film penuh
+  -> audit ContentGuard pra-upload video + channel
   -> master platform
 ```
 
@@ -76,6 +93,10 @@ kali.
   dampak, senjata, dan kontinuitas cedera/pakaian.
 - **Stickman / faceless:** aset berlapis dan render kode untuk konsistensi
   tinggi tanpa kredit model video.
+- **Edukasi anak/keluarga:** variasi konsep, keselamatan audiens, skala
+  bidang terkunci, musik lembut, dan penetapan made for kids.
+- **Review/kompilasi bertransformasi:** ledger sumber/hak, izin/lisensi,
+  dan kontribusi asli yang dominan.
 - **Promo produk / aplikasi:** motion graphics, screenshot, teks tajam,
   beat sync, dan ekspor yang dapat diedit.
 - **Animatic / previsualisasi:** storyboard bergerak, suara sementara, dan
@@ -113,6 +134,7 @@ python3 scripts/qc_media.py ./klip/scene-01.mp4 --json-output ./qc/scene-01.json
 python3 scripts/normalize_clip.py ./klip/scene-01.mp4 ./mezzanine/scene-01.mp4 --width 1920 --height 1080 --fps 24
 python3 scripts/assemble_timeline.py ./edit/timeline.json ./master/film.mp4
 python3 scripts/score_qc.py ./qc/scene-01-score.json
+python3 scripts/audit_content_similarity.py ./contentguard/fingerprints.json --markdown-output ./contentguard/similarity.md
 ```
 
 Gunakan `--help` pada setiap script untuk opsi lengkap.
@@ -136,6 +158,9 @@ di bawah 70 digenerate ulang. Blocker selalu mengalahkan skor.
 
 Skill ini meningkatkan peluang konsistensi dan menemukan kegagalan lebih
 awal, tetapi tidak dapat menjamin wajah identik 100% pada model generatif.
+ContentGuard mengurangi risiko templat, reused content, hak, dan monetisasi,
+tetapi bukan nasihat hukum dan tidak menjamin platform menerima monetisasi
+atau pemegang hak tidak mengajukan klaim.
 Skill juga tidak membuka pembatasan wilayah, kuota, atau kebijakan backend.
 Bila generate video tidak tersedia, proyek tetap dapat dilanjutkan sebagai
 animatic, komik bergerak, render kode, atau prompt pack untuk backend lain.
